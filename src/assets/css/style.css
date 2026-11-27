@@ -983,6 +983,23 @@ a.pdf-switch-opt.is-active:hover { color: var(--bg); }
 .fig-stats .lin b { color: var(--accent); }
 .fig-stats .err b { color: var(--fig-1); }
 
+/* Static diagrams and plots (field map) */
+.fig-box { fill: none; stroke: var(--line); stroke-width: 1.5; }
+.fig-box-hi { stroke: var(--accent); stroke-width: 2; }
+.fig-text { font-family: var(--mono); font-size: 12px; fill: var(--ink); }
+.fig-label.strong { fill: var(--ink); font-weight: 600; }
+.fig-bracket { fill: none; stroke: var(--muted); stroke-width: 1; }
+.fig-arrow { stroke: var(--muted); stroke-width: 1.5; }
+.fig-arrowhead { fill: var(--muted); }
+.fig-grid { stroke: var(--line); stroke-width: 1; }
+.fig-line-a { fill: none; stroke: var(--accent); stroke-width: 2; }
+.fig-pt { stroke: var(--bg); stroke-width: 2; }
+.fig-pt-a { fill: var(--accent); }
+.fig-pt-b { fill: var(--ink); }
+.fig-pt-c { fill: var(--fig-1); }
+.fig-hit { fill: transparent; }
+.fig-note { margin: 0.7rem 0 0; font-size: 0.76rem; color: var(--muted); line-height: 1.5; }
+
 /* print: just the article, in ink */
 @media print {
   .site-head, .site-foot, .crumbs, .pn, .tag-row, .backlinks, .tm-controls, .fig-controls { display: none !important; }
