@@ -154,6 +154,7 @@ masters-thesis:
     - seminar
     - project
     - makebreak
+    - 0_literature
 
 research:
   title: Research
