@@ -3,6 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "description": "Personal university knowledge repository",
+  "//": "sync:literature is an unstable stopgap: it copies from a hardcoded relative path to a local thesis checkout (../../Thesis) and only works on this machine layout. Probably needs rework in the future.",
   "scripts": {
     "dev": "eleventy --serve",
     "build": "eleventy && pagefind --site _site",
