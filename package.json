@@ -5,7 +5,8 @@
   "description": "Personal university knowledge repository",
   "scripts": {
     "dev": "eleventy --serve",
-    "build": "eleventy && pagefind --site _site"
+    "build": "eleventy && pagefind --site _site",
+    "sync:literature": "node -e \"for (const f of ['catalogue.json', 'literature.bib']) require('fs').copyFileSync('../../Thesis/info/thesis-init-literature/' + f, 'src/assets/thesis-literature/' + f)\""
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",

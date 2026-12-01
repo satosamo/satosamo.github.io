@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_research_date": "2026-11-27",
+  "last_research_date": "2026-12-01",
   "sources": [
     {
       "id": "assignment",
@@ -925,6 +925,60 @@
         "source_doi": "",
         "discovered_pdf": "https://arxiv.org/pdf/2608.14112",
         "checked_on": "2026-11-27"
+      }
+    },
+    {
+      "id": "label-allocation",
+      "format": "preprint",
+      "priority": 1,
+      "topics": [
+        "splats",
+        "volume",
+        "positioning"
+      ],
+      "year": 2026,
+      "title": "Where Should the Gaussians Go? Reusable Label-Aware Allocation for Budget-Constrained Gaussian Splatting of Cinematic CT",
+      "creators": [
+        "Bowen Xiang",
+        "Dingjie Su",
+        "Jon S. Heiselman",
+        "Michael I. Miga"
+      ],
+      "venue": "arXiv, venue unconfirmed",
+      "url": "https://arxiv.org/abs/2610.20397",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://radiancefields.com/papers/where-should-the-gaussians-go-reusable-label-aware-allocation-for-budget-constrained-gaussian-splatting-of-cinematic-ct",
+      "note": "A learned prior or a seven-parameter closed form (VACF) turns CT, labels and transfer function into a density over 2 mm cells and places exactly B Gaussians. Only colour, opacity, scale and rotation are fitted per patient. Uses Mitsuba 3 path-traced liver CT (MSD hepatic vessel, external 3D-IRCADb) at 10K-100K Gaussians. The abstract reports 4.5-7.1 dB vessel-masked PSNR over uniform placement. Image quality only, no frame rate or clinical utility. Found through the Radiance Fields directory.",
+      "arxiv": "2610.20397",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2610.20397"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/label-allocation.pdf",
+        "bytes": 1107486,
+        "sha256": "a85b467cd182059a575912e7b16a14709bc7650760855250a1e77e12d06b8146",
+        "url": "https://arxiv.org/pdf/2610.20397",
+        "resolved_url": "https://arxiv.org/pdf/2610.20397",
+        "arxiv_version": "2610.20397v1",
+        "downloaded_on": "2026-12-01"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2610.20397",
+        "source_title": "Where Should the Gaussians Go? Reusable Label-Aware Allocation for Budget-Constrained Gaussian Splatting of Cinematic CT",
+        "page_title": "[2610.20397] Where Should the Gaussians Go? Reusable Label-Aware Allocation for Budget-Constrained Gaussian Splatting of Cinematic CT",
+        "source_creators": [
+          "Xiang, Bowen",
+          "Su, Dingjie",
+          "Heiselman, Jon S.",
+          "Miga, Michael I."
+        ],
+        "source_venue": "",
+        "source_date": "2026/10/14",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2610.20397",
+        "checked_on": "2026-12-01"
       }
     },
     {
@@ -3780,7 +3834,7 @@
       "url": "https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-splats/",
       "pdf_url": "",
       "doi": "",
-      "related_url": "",
+      "related_url": "https://radiancefields.com/platforms/meta",
       "note": "Vendor guidance for this SDK's rendering path. Use the count as a starting point for the trial and measure each candidate renderer on the actual headset.",
       "pdf_candidates": [],
       "archive": null,
@@ -4155,7 +4209,7 @@
       "url": "https://blog.playcanvas.com/new-in-supersplat-webgpu-and-streaming-bring-huge-performance-wins/",
       "pdf_url": "",
       "doi": "",
-      "related_url": "",
+      "related_url": "https://radiancefields.com/supersplat-ships-compute-based-webgpu-rendering-and-automatic-streamed-lod",
       "note": "Vendor implementation notes on WebGPU and streaming. Record test conditions before comparing numbers with headset timings.",
       "pdf_candidates": [],
       "archive": null,
@@ -6296,6 +6350,278 @@
         "source_doi": "10.1371/journal.pone.0312339",
         "discovered_pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0312339&type=printable",
         "checked_on": "2026-11-27"
+      }
+    },
+    {
+      "id": "rf-splatxr-quest3",
+      "format": "engineering",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "SplatXR v0.1.0 Unity Toolkit Brings Gaussian Splats to XR",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/splatxr-brings-interactive-gaussian-splats-to-quest-3",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://github.com/splatxr/splatxr",
+      "note": "Release coverage of the MIT Unity toolkit behind the SplatXR paper (Unity 2022.3+, tested on Unity 6.2). On standalone Quest 3 it reports the 72 fps cap at 50k and 100k splats, a 59 fps average at 200k and 36 fps at 200k in dense indoor views. The docs advise keeping visible splats under roughly 200,000 per scene. Scenes are scanned objects, so re-measure with semi-transparent anatomy.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/splatxr-brings-interactive-gaussian-splats-to-quest-3",
+        "source_title": "SplatXR v0.1.0 Unity Toolkit Brings Gaussian Splats to XR",
+        "page_title": "SplatXR v0.1.0 Unity Toolkit Brings Gaussian Splats to XR",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-unity-vr",
+      "format": "engineering",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2024,
+      "title": "Gaussian Splatting Unity Plugin gets VR Support",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/gaussian-splatting-unity-plugin-gets-vr-support",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://github.com/aras-p/UnityGaussianSplatting",
+      "note": "Setup notes for VR in the reference Unity renderer: URP instead of the built-in pipeline, OpenXR through XR Plugin Management and Multi-Pass render mode. Mentions a DeviceRadixSort aimed at Quest 3 and testing on Quest 3 both standalone and over Link. No timings.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/gaussian-splatting-unity-plugin-gets-vr-support",
+        "source_title": "Gaussian Splatting Unity Plugin gets VR Support",
+        "page_title": "Gaussian Splatting Unity Plugin gets VR Support",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-spark-radix",
+      "format": "engineering",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "Spark Radix 0.0.1 Brings WebGPU Gaussian Splats to three.js",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/spark-radix-brings-webgpu-splat-rendering-to-threejs",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Experimental MIT WebGPU companion to Spark on three.js r186. Reports 1.37x over Spark on WebGPU (Apple M3 Max, Chrome, 1080p, 0.5M-10M splats) but lacks LOD selection and raycasting. Spark itself stays on WebGL2 for headset reach. Check WebXR support in the headset browser before choosing it.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/spark-radix-brings-webgpu-splat-rendering-to-threejs",
+        "source_title": "Spark Radix 0.0.1 Brings WebGPU Gaussian Splats to three.js",
+        "page_title": "Spark Radix 0.0.1 Brings WebGPU Gaussian Splats to three.js",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-compression",
+      "format": "engineering",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2026,
+      "title": "Shrinking 3DGS File Size: Every Compression Format Explained",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/shrinking-3dgs-file-size",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Format overview first published in 2024 and updated August 2026. Gives about 232 bytes per splat for float32 PLY and 16 for PlayCanvas compressed PLY, and describes SPZ v4 with configurable SH bit depth. Read with the compression survey when choosing a headset transfer format, and check faint and thin anatomy after quantization.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/shrinking-3dgs-file-size",
+        "source_title": "Shrinking 3DGS File Size: Every Compression Format Explained",
+        "page_title": "Shrinking 3DGS File Size: Every Compression Format Explained",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-gltf-splats",
+      "format": "engineering",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "KHR_gaussian_splatting: Ratified glTF Splat Extension",
+      "creators": [
+        "Radiance Fields"
+      ],
+      "venue": "Radiance Fields platform directory",
+      "url": "https://radiancefields.com/platforms/the-khronos-group",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://radiancefields.com/the-khronos-group-introduces-a-gltf-baseline-for-gaussian-splatting",
+      "note": "Tracks the glTF 2.0 splat extension from release candidate in February 2026 to ratification, reported as a registry commit on 3 September 2026. The base extension is uncompressed with an ellipse kernel. SPZ compression is a separate draft extension. Confirm status in the Khronos registry before citing.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/platforms/the-khronos-group",
+        "source_title": "KHR_gaussian_splatting — Ratified glTF Splat Extension",
+        "page_title": "KHR_gaussian_splatting — Ratified glTF Splat Extension",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-playcanvas-gltf",
+      "format": "engineering",
+      "priority": 3,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "PlayCanvas Engine v2.21.0 Adds glTF and SPZ Gaussian Splat Loading",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/playcanvas-engine-v2.21.0-adds-gltf-and-spz-gaussian-splat-loading",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Engine-level glTF splat and SPZ v4 import that keeps SPZ quantized on the GPU at roughly 20 bytes per splat. Also adds an XR two-hand manipulation script. Relevant if the WebXR path uses PlayCanvas.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/playcanvas-engine-v2.21.0-adds-gltf-and-spz-gaussian-splat-loading",
+        "source_title": "PlayCanvas Engine v2.21.0 Adds glTF and SPZ Splat Loading",
+        "page_title": "PlayCanvas Engine v2.21.0 Adds glTF and SPZ Splat Loading",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-vksplatting",
+      "format": "engineering",
+      "priority": 3,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2025,
+      "title": "vkSplatting: NVIDIA's Open Source Vulkan Renderer for 3DGS Exploration",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/vksplatting-nvidia-s-open-source-vulkan-renderer-for-3dgs-exploration",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://github.com/nvpro-samples/vk_gaussian_splatting",
+      "note": "Apache-2.0 Vulkan sample that compares vertex and mesh shader pipelines, GPU radix and CPU sorting, and float16 against uint8 SH storage. A readable native reference for the sort and blend stages. Desktop only.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/vksplatting-nvidia-s-open-source-vulkan-renderer-for-3dgs-exploration",
+        "source_title": "vkSplatting: NVIDIA’s Open Source Vulkan Renderer for 3DGS Exploration",
+        "page_title": "vkSplatting: NVIDIA’s Open Source Vulkan Renderer for 3DGS Exploration",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "rf-radiance-meshes",
+      "format": "engineering",
+      "priority": 3,
+      "topics": [
+        "splats",
+        "volume"
+      ],
+      "year": 2025,
+      "title": "Radiance Meshes for Volumetric Reconstruction",
+      "creators": [
+        "Michael Rubloff"
+      ],
+      "venue": "Radiance Fields",
+      "url": "https://radiancefields.com/radiance-meshes",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://github.com/half-potato/radiance_meshes",
+      "note": "Alternative primitive: tetrahedral cells with constant density and linear colour, drawn by the hardware rasterizer. Reported about a third faster than splats at comparable primitive counts, but below peak 3DGS PSNR. Optional comparison for a volume proxy.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://radiancefields.com/radiance-meshes",
+        "source_title": "Radiance Meshes for Volumetric Reconstruction",
+        "page_title": "Radiance Meshes for Volumetric Reconstruction",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-01"
       }
     }
   ]

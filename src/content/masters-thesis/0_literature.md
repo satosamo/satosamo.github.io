@@ -31,7 +31,7 @@ templateEngineOverride: njk
       <div>
         <h3>Gaussian fitting under a fixed budget</h3>
         <p>Compare density control and pruning at matched primitive counts. Keep held-out close-ups and clip planes, and include fine vessels and translucent structures in the quality sweep.</p>
-        <p class="literature-links"><a href="#gsplat-paper">gsplat</a><a href="#taming-3dgs">Taming 3DGS</a><a href="#fixed-budget-volume">Fixed-budget encoding</a><a href="#label-aware-gs">LAGS</a></p>
+        <p class="literature-links"><a href="#gsplat-paper">gsplat</a><a href="#taming-3dgs">Taming 3DGS</a><a href="#fixed-budget-volume">Fixed-budget encoding</a><a href="#label-allocation">Label-aware allocation</a><a href="#label-aware-gs">LAGS</a></p>
       </div>
       <div>
         <h3>Standalone VR</h3>
