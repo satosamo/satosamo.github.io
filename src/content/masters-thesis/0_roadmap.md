@@ -4,136 +4,33 @@ title: "Roadmap"
 
 # Roadmap
 
-![](/images/roadmap.svg)
+*(7.12.2026)* Progress from the thesis repository. Future dates are the current plan and may move; bold ones are fixed.
 
-*(PLACEHOLDER MD TEST)*
-## Castle Building Roadmap
+## Done
 
-## Overview
-A high-level, phase-driven roadmap for planning and executing a castle construction project. Adapt the timelines, resources and deliverables to your scope (historical reconstruction, fantasy build, real-world fortified manor, etc.).
+| When | Milestone |
+|---|---|
+| 26.11 – 3.12.2026 | System specification (draft 1) and literature catalogue, with code found for the papers |
+| 1 – 3.12.2026 | Data prep: DICOM CT to the input contract; first public CT (CT Lung v2) converted |
+| 1 – 4.12.2026 | Path tracer (NVIDIA Warp): delta tracking with scattering, passes the analytic tests, first CT renders |
+| 2.12.2026 | Thesis text: LaTeX skeleton builds; chapters are still placeholders |
+| 3 – 7.12.2026 | Hub: local page that runs the pipeline and links papers, theory and code |
+| 4 – 7.12.2026 | Headset viewer: Gaussian splats in Unity (SplatXR) on the PC and in VR |
 
-## Vision & Objectives
-- Primary vision: Build a durable, functional castle that meets safety, aesthetic and program requirements.
-- Objectives:
-    - Structural integrity and longevity
-    - Defensible layout (if applicable)
-    - Period-appropriate aesthetics / chosen style
-    - Visitor access and safety
-    - Budget and schedule adherence
+## In progress
 
-## Success Criteria
-- Structural inspection passed
-- Key spaces (keep, great hall, gatehouse, towers) functional and approved
-- Systems (water, drainage, basic utilities) operational
-- Final budget within agreed variance
-- Handover documentation and maintenance plan complete
+- Headset viewer: freeze fix (done, profiling pending) and two-hand grab and scale.
 
----
+## Next
 
-## Phases & High-Level Timeline
-1. Concept & Feasibility — 2–6 weeks
-2. Site Survey & Permits — 4–12 weeks (parallel tasks possible)
-3. Schematic & Detailed Design — 8–16 weeks
-4. Site Preparation & Foundations — 4–12 weeks
-5. Superstructure (walls, towers) — 12–36 weeks
-6. Roof, Floors & Openings — 8–20 weeks
-7. Interiors & Systems — 8–20 weeks
-8. Defenses, Landscaping & External Works — 6–16 weeks
-9. Commissioning & Inspections — 2–6 weeks
-10. Handover & Maintenance Setup — 2–4 weeks
-
-(Adjust durations according to scale and resources.)
-
----
-
-## Example Milestones
-- M1: Feasibility report approved
-- M2: Planning permission granted
-- M3: Foundation completed and inspected
-- M4: External walls closed / weather-tight
-- M5: Roof complete
-- M6: Systems commissioned
-- M7: Final inspection passed
-- M8: Handover complete
-
-Each milestone should include acceptance criteria, owner, target date, and required documents.
-
----
-
-## Roles & Responsibilities
-- Project Sponsor — funding and strategic decisions
-- Project Manager — schedule, budget, coordination
-- Lead Architect / Historian — design and authenticity
-- Structural Engineer — foundations and load-bearing elements
-- Site Manager / Contractor — daily site operations
-- MEP Engineer — utilities and systems
-- Safety Officer — site safety and compliance
-- QA / Inspector — quality checks and sign-offs
-
----
-
-## Resource Plan
-- Materials: stone/brick, lime mortar, timber, metalwork, roofing materials
-- Equipment: excavation, scaffolding, lifting equipment
-- Labor: masons, carpenters, laborers, specialists
-- Consultants: archaeologist (if needed), conservation specialist, planners
-- Budget categories: design, permits, materials, labor, contingencies, professional fees
-
----
-
-## Risk Register (sample entries)
-- Ground conditions worse than expected — mitigant: pre-construction geotechnical survey, contingency budget
-- Permit delays — mitigant: early engagement with authorities, buffer in schedule
-- Material shortages / price increases — mitigant: early procurement, alternate suppliers
-- Weather impacts — mitigant: phased scheduling, temporary weather protection
-
----
-
-## Deliverables per Phase
-- Concept: vision statement, feasibility study, preliminary cost estimate
-- Design: schematic plans, detailed drawings, structural calculations, specification
-- Construction: daily logs, inspection reports, material certificates
-- Commissioning: system test reports, safety certificates
-- Handover: as-built drawings, O&M manuals, maintenance schedule
-
----
-
-## Communication Plan
-- Weekly site report (to stakeholders)
-- Bi-weekly progress meeting (project team)
-- Monthly executive summary (sponsor)
-- Change control process: log changes, impact assessment, formal approval
-
----
-
-## Acceptance Checklist (before Handover)
-- Structural certificate obtained
-- Fire & life-safety checks passed
-- Utilities functional (water, power where applicable)
-- Drainage and erosion control verified
-- Accessibility / paths inspected
-- As-built drawings and documentation delivered
-
----
-
-## Maintenance & Lifecycle
-- Routine inspections (annual)
-- Masonry repointing schedule (as required)
-- Roof and drainage maintenance (bi-annual)
-- Record-keeping for repairs and conservation
-
----
-
-## Templates & Notes
-- Milestone template: Title, Owner, Target date, Acceptance criteria, Status
-- Task template: ID, Description, Assignee, Start/End, Dependencies, Estimate, Status
-- Change request template: ID, Description, Impact (schedule/budget/scope), Decision
-
----
-
-## Appendix
-- Glossary of terms
-- Reference standards and local regulations
-- Contact list (authorities, suppliers, consultants)
-
-Customize this roadmap to your project's scale, style and legal context. Use the milestones and templates to convert the plan into a detailed project schedule and task list.
+| By | Milestone |
+|---|---|
+| 11.12.2026 | Headset route chosen |
+| 24.12.2026 | Path tracer checked against a reference renderer; first Gaussian model fitted to its images and viewed in the headset |
+| 3.1.2027 | One command from scan to headset package |
+| 24.1.2027 | Presets, layers and clip plane on the Quest 3 at the target frame rate |
+| **10.2.2027** | **Pre-defence demo: a public CT from scan to headset** |
+| 12.3.2027 | Live server: edits from the headset come back as updated Gaussians |
+| 9.4.2027 | Full evaluation and clinician sessions |
+| 16.4.2027 | Feature freeze |
+| **7.5.2027** | **Submission** |
