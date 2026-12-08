@@ -29,7 +29,7 @@ Thesis progress.
 |  |  |
 |  |  |
 |  |  |
-| **10.2.2027** | **Pre-defence** |
+| **8.2.2027** | **Pre-defence** |
 |  |  |
 |  |  |
 |  |  |
