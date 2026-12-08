@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_research_date": "2026-12-01",
+  "last_research_date": "2026-12-02",
   "sources": [
     {
       "id": "assignment",
@@ -83,6 +83,48 @@
         "source_doi": "",
         "discovered_pdf": "https://arxiv.org/pdf/2404.11285",
         "checked_on": "2026-11-27"
+      }
+    },
+    {
+      "id": "siemens-gs-patent",
+      "format": "patent",
+      "priority": 1,
+      "topics": [
+        "positioning",
+        "splats",
+        "volume",
+        "clipping",
+        "xr"
+      ],
+      "year": 2026,
+      "title": "Computer-implemented method of generating, for use in a rendering process, a representation of a volumetric dataset representing a medical volume",
+      "creators": [
+        "Klaus Engel",
+        "Martin Kraus"
+      ],
+      "venue": "US patent application US 2026/0094350 A1 (Siemens Healthineers AG; application 19/340,983; priority DE 10 2024 209 461.7, 2024-09-27; published 2026-04-02; pending)",
+      "url": "https://patents.google.com/patent/US20260094350A1/en",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Siemens patent application on the same pipeline as Stage 1. Path-trace many views of a medical volume for each rendering configuration (transfer function, clip plane, lighting, bounding box or timestep). Fit Gaussian splats to each set, store a shared global set plus per-configuration difference sets with selection data and a zoom-based resolution hierarchy, then pick and rasterize the matching sets on phones, tablets and AR/VR displays. The research version is Niedermayr et al. (cinematic-anatomy), also with Engel. Nothing is re-traced after an edit, and no device timings are reported. Live updates, lighting after edits and budgets measured on headsets lie outside the described method. Claims read verbatim on 2026-12-02. Claim 1 is broad: sets of functions for different rendering configurations, chosen functions with a 3D location and visual attributes, stored with selection data based on the configurations. It names neither Gaussians nor path tracing; Gaussian splats (claim 3), clip plane, transfer function, lighting and bounding box (claim 4), rendered views (claim 8) and physically based rendering (claim 11) are dependent claims. Claim 12 covers selecting functions by the selection data and rendering parameters, then rendering. A live server that generates new sets and stores them with selection data may fall under claim 1 as written. Pending, so claims may narrow in examination; the cinematic-anatomy preprint (April 2024) predates the September 2024 priority. Cite as related work; DE and JP family members listed.",
+      "pdf_candidates": [],
+      "archive": {
+        "path": "pdfs/patent/siemens-gs-patent.pdf",
+        "bytes": 523163,
+        "sha256": "50953cb622eca3d8f1d83f3ef97d4d4672cab135b54453d8e5b346c63f9048de"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://patents.google.com/patent/US20260094350A1/en",
+        "source_title": "Computer-implemented method of generating, for use in a rendering process, a representation of a volumetric dataset representing a medical volume",
+        "page_title": "US20260094350A1 - Computer-implemented method of generating, for use in a rendering process, a representation of a volumetric dataset representing a medical volume \n      - Google Patents",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
       }
     },
     {
@@ -276,7 +318,7 @@
       "venue": "MICCAI",
       "url": "https://arxiv.org/abs/2507.06647",
       "pdf_url": "https://papers.miccai.org/miccai-2025/paper/0380_paper.pdf",
-      "doi": "",
+      "doi": "10.1007/978-3-032-05127-1_13",
       "related_url": "https://github.com/med-air/ClipGS",
       "note": "Read dual exterior/interior representations and the evaluation of slices through anatomy. Inspect the code license separately.",
       "arxiv": "2507.06647",
@@ -459,7 +501,11 @@
       "related_url": "",
       "note": "Compare label-aware densification and the reported mixed-reality experiment, especially vessel preservation. Confirm device, scene budget and timings in the full paper.",
       "pdf_candidates": [],
-      "archive": null,
+      "archive": {
+        "path": "pdfs/paper/label-aware-gs.pdf",
+        "bytes": 17722447,
+        "sha256": "aaa73e3f249f382d8ba6da752ac0a7651b9fa6f15980e64beb78584639f2bb25"
+      },
       "evidence": {
         "link_status": "reachable",
         "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/42776865/",
@@ -505,7 +551,7 @@
       "venue": "ECCV",
       "url": "https://arxiv.org/abs/2505.17338",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1007/978-3-032-37624-4_16",
       "related_url": "https://gaozhongpai.github.io/renderfm/",
       "note": "Feed-forward proxy generation provides a comparator for time to first usable model. Record the offline training requirements and test-time settings.",
       "arxiv": "2505.17338",
@@ -682,7 +728,7 @@
       "venue": "IEEE TVCG",
       "url": "https://arxiv.org/abs/2504.13339",
       "pdf_url": "https://www.evl.uic.edu/documents/ldyken_ieeetvcg.pdf",
-      "doi": "",
+      "doi": "10.1109/TVCG.2026.3694460",
       "related_url": "https://github.com/ldyken53/VEG",
       "note": "Scalar-carrying Gaussians provide a distinct reference for transfer-function flexibility. Compare how the method handles gradually transparent regions and local shading.",
       "arxiv": "2504.13339",
@@ -736,7 +782,7 @@
       "venue": "IEEE TVCG / PacificVis",
       "url": "https://arxiv.org/abs/2504.17954",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1109/TVCG.2025.3567121",
       "related_url": "",
       "note": "Contrast transfer-function editability based on opacity levels with appearance baked from path-traced views.",
       "arxiv": "2504.17954",
@@ -837,7 +883,7 @@
       "venue": "IEEE VIS",
       "url": "https://arxiv.org/abs/2507.13586",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1109/TVCG.2025.3634643",
       "related_url": "",
       "note": "Inspect texture-enhanced primitives for detail at modest budgets. Record the shading model when comparing editable appearance.",
       "arxiv": "2507.13586",
@@ -1089,6 +1135,441 @@
       }
     },
     {
+      "id": "liu-compact-physics-gs",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "positioning",
+        "splats",
+        "volume"
+      ],
+      "year": 2026,
+      "title": "Compact and Physics-Aware 3D Gaussian Splatting for Medical Imaging",
+      "creators": [
+        "YuFei Liu",
+        "Yiheng Cao",
+        "Yaning Liu",
+        "Ze Yang",
+        "Lingxiao Zhao"
+      ],
+      "venue": "ICBBE 2026 (6th International Conference on Biomedicine and Bioinformatics Engineering, ACM), pp. 79–84",
+      "url": "https://doi.org/10.1145/3822183.3822197",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3822183.3822197",
+      "doi": "10.1145/3822183.3822197",
+      "related_url": "",
+      "note": "Missed by the first pass and absent from general web search; found through Crossref (ACM records) on 2026-12-02. Published 2026-04-17, open access (CC BY 4.0). Fits 3DGS to medical volumes with three changes that bear on FIT: Gaussians initialised from voxel intensity and the transfer function instead of structure-from-motion (compare CTBakeGS and label-allocation), depth-distortion and entropy terms that stop soft tissue collapsing into hollow shells (G6), and octree geometry coding plus attribute autoencoding for 10–20× compression (PKG). Read for the initialisation and the shell regularisers. Note written from the abstract: the reference renderer, Gaussian counts and frame rates are not known until read. Cao and Zhao are also authors of medical-multi-material; Zhao's group also wrote realtime-dynamic-illumination and env-synced-mr-dvr.",
+      "pdf_candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3822183.3822197"
+      ],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02",
+        "pdf_attempts": {
+          "https://dl.acm.org/doi/pdf/10.1145/3822183.3822197": "HTTP 403"
+        }
+      }
+    },
+    {
+      "id": "gs-anatomy-validation-review",
+      "format": "preprint",
+      "priority": 1,
+      "topics": [
+        "positioning",
+        "evaluation",
+        "clipping"
+      ],
+      "year": 2026,
+      "title": "Bringing Photorealistic Anatomy Beyond the Workstation with Gaussian Splatting: Opportunities, Limitations, and Validation Priorities",
+      "creators": [
+        "Amy Avakian",
+        "Muhammad Umair"
+      ],
+      "venue": "Preprints.org (MDPI), not peer reviewed",
+      "url": "https://doi.org/10.20944/preprints202610.2377.v1",
+      "pdf_url": "",
+      "doi": "10.20944/preprints202610.2377.v1",
+      "related_url": "",
+      "note": "Narrative review posted 2026-10-23 (CC BY). Names a \"view-space limitation\": training cameras orbit the anatomy, so the interior is never observed and no clip plane recovers, for example, intracardiac anatomy from a cardiac splat. Argues that a splat is an inferred representation whose geometric and densitometric fidelity must be measured, and that splats belong to communication, education and qualitative review until validated, which matches the use cases in spec file 01. Cite in positioning and limitations. The view-space point bears on G6, on the clipped views of EVA-03 and on where the path-traced training cameras go (FIT-01). Matej was pointed to it on 2026-12-02 under the title \"How Close Is Gaussian Splatting to the Clinic?\"; no registered version carries that title (preprints.org blocks scripts), so check for a newer version or a journal version before citing.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://www.preprints.org/manuscript/202610.2377/v1",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "kelkar-texture-atlas",
+      "format": "preprint",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2026,
+      "title": "Bake It Till You Make It: Ultrafast Spatial Texture-Atlas Splatting",
+      "creators": [
+        "Neel Kelkar",
+        "Simon Niedermayr",
+        "Kaloian Petkov",
+        "Klaus Engel",
+        "Rüdiger Westermann"
+      ],
+      "venue": "arXiv, venue unconfirmed",
+      "url": "https://arxiv.org/abs/2607.13808",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://nilkel.github.io/bitymi/",
+      "note": "Same TUM and Siemens Healthineers authors as cinematic-anatomy and siemens-gs-patent; found by following their recent work. Not medical. 2D surfels hold geometry and view-dependent colour, high-frequency texture is baked into a hardware texture atlas, and no network runs at render time: 7–9× faster than 3DGS at equal PSNR, 2,700–4,400 FPS through the hardware rasteriser. Read as a sign of where this group's medical pipeline may go next, and for the hardware-rasteriser route if sorted Gaussians miss the headset budget (spec file 05). Watch for a medical follow-up.",
+      "arxiv": "2607.13808",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2607.13808"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/kelkar-texture-atlas.pdf",
+        "bytes": 35441710,
+        "sha256": "22126d124d8e5d20ccb300cdae5c3248109972344c1f228fb694c5a2b3c07b8f"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2607.13808",
+        "source_title": "Bake It Till You Make It: Ultrafast Spatial Texture-Atlas Splatting",
+        "page_title": "[2607.13808] Bake It Till You Make It: Ultrafast Spatial Texture-Atlas Splatting",
+        "source_creators": [
+          "Kelkar, Neel",
+          "Niedermayr, Simon",
+          "Petkov, Kaloian",
+          "Engel, Klaus",
+          "Westermann, Rüdiger"
+        ],
+        "source_venue": "",
+        "source_date": "2026/07/15",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2607.13808",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "kelkar-hybrid-latents",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "splats"
+      ],
+      "year": 2026,
+      "title": "Hybrid Latents: Geometry-Appearance-Aware Surfel Splatting",
+      "creators": [
+        "Neel Kelkar",
+        "Simon Niedermayr",
+        "Klaus Engel",
+        "Rüdiger Westermann"
+      ],
+      "venue": "arXiv, venue unconfirmed",
+      "url": "https://arxiv.org/abs/2604.14928",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Predecessor of kelkar-texture-atlas from the same group. 2D Gaussians with per-Gaussian latents plus a hash grid; probabilistic pruning and a sparsity loss reach comparable fidelity with an order of magnitude fewer primitives. Optional reading for budget enforcement by pruning (FIT-03).",
+      "arxiv": "2604.14928",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2604.14928"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/kelkar-hybrid-latents.pdf",
+        "bytes": 31670638,
+        "sha256": "1150b77a4389cb7520f62f1652152a49eee1b8964366376e48e8e8f5f364e048"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2604.14928",
+        "source_title": "Hybrid Latents: Geometry-Appearance-Aware Surfel Splatting",
+        "page_title": "[2604.14928] Hybrid Latents: Geometry-Appearance-Aware Surfel Splatting",
+        "source_creators": [
+          "Kelkar, Neel",
+          "Niedermayr, Simon",
+          "Engel, Klaus",
+          "Westermann, Rüdiger"
+        ],
+        "source_venue": "",
+        "source_date": "2026/04/16",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2604.14928",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "shear-warp-gaussian",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "volume",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "Gaussian Volumetric Representation for Efficient Shear-Warp Visualization",
+      "creators": [
+        "Mayuri Mathur",
+        "Ojaswa Sharma"
+      ],
+      "venue": "ECCV 2026 (LNCS), pp. 640–657",
+      "url": "https://arxiv.org/abs/2607.25377",
+      "pdf_url": "",
+      "doi": "10.1007/978-3-032-37461-5_35",
+      "related_url": "",
+      "note": "Fits Gaussians to the volume itself (sparse voxel and slice samples, a Monte Carlo estimate of the dense objective) rather than to rendered views, then renders by shear-warp; MRI and cryosection data, organ-selective display, up to 43.86 FPS at 11.31:1 compression. The opposite design to the thesis, which fits to path-traced images: the transfer function stays editable (as in veg) but the path-traced look is lost. Read the sampling curriculum only if stage 3 direction 2 (Gaussians that store scan values) is pursued.",
+      "arxiv": "2607.25377",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2607.25377"
+      ],
+      "archive": {
+        "path": "pdfs/paper/shear-warp-gaussian.pdf",
+        "bytes": 9488400,
+        "sha256": "3832d8d94b9e9674d4a64445cdf61b0df2c34edd41fa80b5d86857d4ee7f18c7"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2607.25377",
+        "source_title": "Gaussian Volumetric Representation for Efficient Shear-Warp Visualization",
+        "page_title": "[2607.25377] Gaussian Volumetric Representation for Efficient Shear-Warp Visualization",
+        "source_creators": [
+          "Mathur, Mayuri",
+          "Sharma, Ojaswa"
+        ],
+        "source_venue": "",
+        "source_date": "2026/07/28",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2607.25377",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "esvr",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "volume",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "ESVR: 3D Ellipsoid-based Sparse Volume Rendering via Structure-aware Primitive Learning and Per-primitive Ray Sampling",
+      "creators": [
+        "Jeon, Suemin",
+        "Kim, Youjin",
+        "Park, Jungwoo",
+        "Lee, Kyungryun",
+        "Jeong, Won-Ki"
+      ],
+      "venue": "IEEE VIS 2026 (accepted, per the arXiv comment)",
+      "url": "https://arxiv.org/abs/2608.05564",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Learns bounded ellipsoids from the raw volume rather than from DVR images and samples each primitive along the ray, so the transfer function stays editable; up to four orders of magnitude compression at 43–223 FPS on large sparse scientific volumes. Another \"data in the Gaussians, look computed on the GPU\" design like veg. Belongs in the related-work table and in stage 3 direction 2, not in the path-traced pipeline.",
+      "arxiv": "2608.05564",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2608.05564"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/esvr.pdf",
+        "bytes": 45554284,
+        "sha256": "cb5dbf6c5c540a6b1ce321586788168a46d89159c53a9cc213fe8157018f1719"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2608.05564",
+        "source_title": "ESVR: 3D Ellipsoid-based Sparse Volume Rendering via Structure-aware Primitive Learning and Per-primitive Ray Sampling",
+        "page_title": "[2608.05564] ESVR: 3D Ellipsoid-based Sparse Volume Rendering via Structure-aware Primitive Learning and Per-primitive Ray Sampling",
+        "source_creators": [
+          "Jeon, Suemin",
+          "Kim, Youjin",
+          "Park, Jungwoo",
+          "Lee, Kyungryun",
+          "Jeong, Won-Ki"
+        ],
+        "source_venue": "",
+        "source_date": "2026/08/06",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2608.05564",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "variable-basis-mapping",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "volume",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "Variable Basis Mapping for Real-Time Volumetric Visualization",
+      "creators": [
+        "Li, Qibiao",
+        "Wang, Yuxuan",
+        "Cai, Youcheng",
+        "Du, Huangsheng",
+        "Liu, Ligang"
+      ],
+      "venue": "arXiv, under review",
+      "url": "https://arxiv.org/abs/2601.09417",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Closed-form mapping from wavelet coefficients of a volume to 3DGS parameters, followed by a short image-space fine-tune. Like ctbakegs it builds Gaussians from the data instead of training from scratch; a candidate initialisation for fitting and for faster stage 2 refits (LIV-05).",
+      "arxiv": "2601.09417",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2601.09417"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/variable-basis-mapping.pdf",
+        "bytes": 6233693,
+        "sha256": "de14d36f935ceeadf6add74580f4be34eb8c06e166e6ecb111741ad7f38a93f1"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2601.09417",
+        "source_title": "Variable Basis Mapping for Real-Time Volumetric Visualization",
+        "page_title": "[2601.09417] Variable Basis Mapping for Real-Time Volumetric Visualization",
+        "source_creators": [
+          "Li, Qibiao",
+          "Wang, Yuxuan",
+          "Cai, Youcheng",
+          "Du, Huangsheng",
+          "Liu, Ligang"
+        ],
+        "source_venue": "",
+        "source_date": "2026/01/14",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2601.09417",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "sixdgs",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "splats",
+        "volume"
+      ],
+      "year": 2025,
+      "title": "6DGS: Enhanced Direction-Aware Gaussian Splatting for Volumetric Rendering",
+      "creators": [
+        "Gao, Zhongpai",
+        "Planche, Benjamin",
+        "Zheng, Meng",
+        "Choudhuri, Anwesa",
+        "Chen, Terrence",
+        "Wu, Ziyan"
+      ],
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/abs/2410.04974",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Cited as a baseline by factorsplat, ctbakegs, xclipgs and label-allocation; some authors overlap with xclipgs. 6D spatial-angular Gaussians for strongly view-dependent, physically based ray-traced scenes: up to 15.7 dB above 3DGS with 66.5% fewer Gaussians on its own benchmark. Read only if view-dependent colour of path-traced volumes costs too many SH coefficients in the package (PKG) or the budget.",
+      "arxiv": "2410.04974",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2410.04974"
+      ],
+      "archive": {
+        "path": "pdfs/paper/sixdgs.pdf",
+        "bytes": 11350447,
+        "sha256": "89f2478484a59a08446893f92bf2e437ad3fd894277ddcb92bfe821c2fc7c53b"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2410.04974",
+        "source_title": "6DGS: Enhanced Direction-Aware Gaussian Splatting for Volumetric Rendering",
+        "page_title": "[2410.04974] 6DGS: Enhanced Direction-Aware Gaussian Splatting for Volumetric Rendering",
+        "source_creators": [
+          "Gao, Zhongpai",
+          "Planche, Benjamin",
+          "Zheng, Meng",
+          "Choudhuri, Anwesa",
+          "Chen, Terrence",
+          "Wu, Ziyan"
+        ],
+        "source_venue": "",
+        "source_date": "2024/10/07",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2410.04974",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "petkov-guided-nerf",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "positioning",
+        "volume"
+      ],
+      "year": 2023,
+      "title": "Guided Training of NeRFs for Medical Volume Rendering",
+      "creators": [
+        "Kaloian Petkov"
+      ],
+      "venue": "ACM SIGGRAPH 2023 Posters",
+      "url": "https://doi.org/10.1145/3588028.3603657",
+      "pdf_url": "",
+      "doi": "10.1145/3588028.3603657",
+      "related_url": "",
+      "note": "Siemens Healthineers precursor of the cinematic-anatomy line, found by following its authors: NeRFs trained on pre-rendered photorealistic CT images, with differentiable rendering to choose training views. Two-page poster, closed access. Cite for the history of \"path-trace offline, learn a compact proxy\" and for training-view selection (FIT-01).",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "lightfield-medical-gs",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "positioning",
+        "xr"
+      ],
+      "year": 2026,
+      "title": "High-quality medical content rendering for glasses-free three-dimensional light-field interactive display based on anti-aliased 3D Gaussian splatting",
+      "creators": [
+        "Yulin Du",
+        "Zhengyang Li",
+        "Haigang Ma",
+        "Xinzhu Sang",
+        "Peiren Wang"
+      ],
+      "venue": "Optics Express",
+      "url": "https://doi.org/10.1364/OE.604533",
+      "pdf_url": "",
+      "doi": "10.1364/OE.604533",
+      "related_url": "",
+      "note": "Medical 3DGS on an 8K glasses-free light-field display prototype at over 109 FPS, with display-aware anti-aliasing of the projected covariances (compare mip-splatting) and conversion to textured meshes for light-field encoding. The abstract does not say how training images were rendered or lit. Peripheral to the headset focus; cite as another non-workstation display route for medical splats. Open access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://validate.perfdrive.com/?ssa=c7a2c817-46e3-d34b-a307-7172e9db4e0e&ssb=53176204597&ssc=https%3A%2F%2Fopg.optica.org%2Fabstract.cfm%3FURI%3Doe-34-15-27213&ssi=0bf79196-d3hy-47d0-ef28-f00cb55142ce&ssk=botmanager_support@radware.com&ssm=78459733353652849101821574254836&ssn=24c0f51c516480d5e8c69d9b2df83e9690634d3f4528-6ae3-03f0-c394f0&sso=0c1c3f0-c94a-1e8b7e7fb3f57fbc9d057de6950f1af837c955efdfbebed4&ssp=00301223961796293922179628182616957&ssq=29868962498182996157924981608859133760937&ssr=NzguMTI5LjM2LjI0&sst=ThesisLiteratureCatalogue%2F1.0%20%28academic%20bibliography%20and%20public%20PDF%20archive%29&ssv=&ssw=",
+        "source_title": "",
+        "page_title": "Radware Captcha Page",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
       "id": "pbrt-book",
       "format": "book",
       "priority": 1,
@@ -1309,7 +1790,7 @@
       "title": "Efficient Unbiased Volume Path Tracing on the GPU",
       "creators": [
         "Nikolai Hofmann",
-        "Wayne Evans"
+        "Alex Evans"
       ],
       "venue": "Ray Tracing Gems II",
       "url": "https://link.springer.com/chapter/10.1007/978-1-4842-7185-8_43",
@@ -1801,7 +2282,7 @@
       "venue": "ECCV",
       "url": "https://arxiv.org/abs/2003.08934",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1007/978-3-030-58452-8_24",
       "related_url": "https://www.matthewtancik.com/nerf",
       "note": "Read the discrete volume accumulation formula and the discussion of scene representation for introductory context.",
       "arxiv": "2003.08934",
@@ -1895,14 +2376,22 @@
       ],
       "venue": "NVIDIA GTC, session S6535",
       "url": "https://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf",
-      "pdf_url": "",
+      "pdf_url": "https://web.archive.org/web/20161020013414id_/http://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf",
       "doi": "",
       "related_url": "https://comaniciu.net/Papers/FromMedicalImagingToPrecisionMedicine_MIA16.pdf",
-      "note": "Assignment talk. The legacy slides link redirects to the general NVIDIA On-Demand page. The related Medical Image Analysis paper provides an accessible account of the rendering method.",
+      "note": "Assignment talk. NVIDIA now redirects the original slides link to the general On-Demand page. The archived PDF is the Wayback Machine capture of 20 October 2016; the 2018 and July 2024 captures have the same content hash. The related Medical Image Analysis paper gives a peer-reviewed account of the rendering method.",
       "pdf_candidates": [
+        "https://web.archive.org/web/20161020013414id_/http://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf",
         "https://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf"
       ],
-      "archive": null,
+      "archive": {
+        "path": "pdfs/talk/engel-gtc.pdf",
+        "bytes": 6749112,
+        "sha256": "23377e815cac1ae452b932b421b2fb44b107adcd1b81cc729e3dd0583d77fac5",
+        "url": "https://web.archive.org/web/20161020013414id_/http://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf",
+        "resolved_url": "https://web.archive.org/web/20161020013414id_/http://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf",
+        "downloaded_on": "2026-12-02"
+      },
       "evidence": {
         "link_status": "reachable",
         "resolved_url": "https://www.nvidia.com/en-us/on-demand/",
@@ -1917,6 +2406,82 @@
         "pdf_attempts": {
           "https://on-demand.gputechconf.com/gtc/2016/presentation/s6535-klaus-engel-real-time-monte-carlo-path-tracing-medical-volume-data.pdf": "response is not a PDF"
         }
+      }
+    },
+    {
+      "id": "engel-40-jahre-ct",
+      "format": "talk",
+      "priority": 2,
+      "topics": [
+        "volume",
+        "positioning"
+      ],
+      "year": 2015,
+      "title": "Siemens 40 Jahre CT: Vortrag zu Cinematic Rendering",
+      "creators": [
+        "Klaus Engel"
+      ],
+      "venue": "Siemens 40 years of CT event, YouTube recording",
+      "url": "https://www.youtube.com/watch?v=EMRml3icmhs",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "German talk of about 6 minutes introducing Cinematic Rendering. Engel presents it as a software-only add-on that renders directly from CT data, introduced the previous November on the syngo.via Frontier research platform. He motivates it with subsurface scattering in skin, shadows as depth cues and ambient occlusion for shape. He then compares it side by side with traditional volume rendering on muscle, stent-overlap and fracture cases, and names patient communication as a neglected use. The archived PDF is a rendered transcript of the YouTube auto-captions, uncorrected. The talk is promotional, so cite the GTC talk or the papers for the method.",
+      "pdf_candidates": [],
+      "archive": {
+        "path": "pdfs/talk/engel-40-jahre-ct.pdf",
+        "bytes": 117947,
+        "sha256": "d922051be4566146bd8e07bd883a93c7e5d3e01581cbb0ea91651208a158564c"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://www.youtube.com/watch?v=EMRml3icmhs",
+        "source_title": "Siemens 40 Jahre CT – Vortrag Dr. Klaus Engel, Principal-Key Exp. Visualisierung, Siemens Healthcare",
+        "page_title": "Siemens 40 Jahre CT – Vortrag Dr. Klaus Engel, Principal-Key Exp. Visualisierung, Siemens Healthcare - YouTube",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "engel-40-jahre-ct-en",
+      "format": "talk",
+      "priority": 2,
+      "topics": [
+        "volume",
+        "positioning"
+      ],
+      "year": 2015,
+      "title": "Siemens 40 Years of CT: Talk on Cinematic Rendering (English translation)",
+      "creators": [
+        "Klaus Engel"
+      ],
+      "venue": "Siemens 40 years of CT event, YouTube recording",
+      "url": "https://www.youtube.com/watch?v=EMRml3icmhs",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "English translation of engel-40-jahre-ct. Claude translated the uncorrected auto-caption transcript on 2026-12-02, fixed the caption errors and joined the fragments into paragraphs, with a timestamp at the start of each. It has not been checked against the audio, so quote the German original when citing.",
+      "pdf_candidates": [],
+      "archive": {
+        "path": "pdfs/talk/engel-40-jahre-ct-en.pdf",
+        "bytes": 92959,
+        "sha256": "334e5914e22c55f56a6f109dc04d9ff0846ce4c58015e8af5bdf4c5fbbdb81af"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://www.youtube.com/watch?v=EMRml3icmhs",
+        "source_title": "Siemens 40 Jahre CT – Vortrag Dr. Klaus Engel, Principal-Key Exp. Visualisierung, Siemens Healthcare",
+        "page_title": "Siemens 40 Jahre CT – Vortrag Dr. Klaus Engel, Principal-Key Exp. Visualisierung, Siemens Healthcare - YouTube",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
       }
     },
     {
@@ -2524,6 +3089,444 @@
       }
     },
     {
+      "id": "cinematic-rendering-ajr",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "volume",
+        "imaging",
+        "evaluation"
+      ],
+      "year": 2017,
+      "title": "Cinematic Rendering in CT: A Novel, Lifelike 3D Visualization Technique",
+      "creators": [
+        "Marwen Eid",
+        "Carlo N. De Cecco",
+        "John W. Nance",
+        "Damiano Caruso",
+        "Moritz H. Albrecht",
+        "Adam J. Spandorfer",
+        "Domenico De Santis",
+        "Akos Varga-Szemes",
+        "U. Joseph Schoepf"
+      ],
+      "venue": "American Journal of Roentgenology, pp. 370–379",
+      "url": "https://doi.org/10.2214/AJR.17.17850",
+      "pdf_url": "",
+      "doi": "10.2214/AJR.17.17850",
+      "related_url": "",
+      "note": "The uncatalogued source most often linked in the snowball: ten catalogued sources cite it or are cited by it. The standard radiology introduction to cinematic rendering, its principle and its clinical and teaching uses. Cite when introducing the path-traced look to a clinical audience and in the clinician protocol (EVA-23). Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "adaptive-temporal-sampling",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "volume",
+        "live",
+        "xr"
+      ],
+      "year": 2019,
+      "title": "Adaptive Temporal Sampling for Volumetric Path Tracing of Medical Data",
+      "creators": [
+        "Jana Martschinke",
+        "Stefan Hartnagel",
+        "Benjamin Keinert",
+        "Klaus Engel",
+        "Marc Stamminger"
+      ],
+      "venue": "Computer Graphics Forum, pp. 67–76",
+      "url": "https://doi.org/10.1111/cgf.13771",
+      "pdf_url": "",
+      "doi": "10.1111/cgf.13771",
+      "related_url": "",
+      "note": "FAU and Siemens (Engel). Reprojects volumetric path-tracing samples over time, weights history by an accumulated error and chooses per-pixel sample counts adaptively, motivated by VR, where the camera never rests and progressive rendering flickers. It is the direct path-tracing alternative that spec file 02 argues against for headsets, and a way for the stage 2 server to trace update views faster. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "realtime-dynamic-illumination",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "volume",
+        "relighting",
+        "live"
+      ],
+      "year": 2025,
+      "title": "Real-Time Realistic Volume Rendering of Consistently High Quality With Dynamic Illumination",
+      "creators": [
+        "Chunxiao Xu",
+        "Haojie Cheng",
+        "Zhenxin Chen",
+        "Jiajun Wang",
+        "Yibo Chen",
+        "Lingxiao Zhao"
+      ],
+      "venue": "IEEE TVCG, pp. 5288–5303",
+      "url": "https://doi.org/10.1109/TVCG.2024.3445339",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2024.3445339",
+      "related_url": "",
+      "note": "From Lingxiao Zhao's group, found by following the authors of liu-compact-physics-gs. Real-time volumetric path tracing for DVR: a lower-variance shading model, an octree-plus-macrocell acceleration structure and a spatiotemporal denoiser that splits radiance into a detailed low-noise part and a coarse noisy part, stable under fast interaction and changing light. A candidate tracer for the stage 2 server and a strong reference point for \"path tracing directly\" in spec file 02. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/10638786/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "volumetric-illumination-survey",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "volume",
+        "relighting",
+        "evaluation"
+      ],
+      "year": 2014,
+      "title": "A Survey of Volumetric Illumination Techniques for Interactive Volume Rendering",
+      "creators": [
+        "Daniel Jönsson",
+        "Erik Sundén",
+        "Anders Ynnerman",
+        "Timo Ropinski"
+      ],
+      "venue": "Computer Graphics Forum, pp. 27–51",
+      "url": "https://doi.org/10.1111/cgf.12252",
+      "pdf_url": "",
+      "doi": "10.1111/cgf.12252",
+      "related_url": "",
+      "note": "Classifies interactive volumetric illumination by technique, performance and claimed perceptual benefit. Use it to place the path tracer and the classic baseline (EVA-13: local gradient shading) in one taxonomy and as the map of stage 3 lighting candidates (light volumes, precomputed and photon-based methods). Seven catalogued sources link to it.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "photon-field-networks",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "volume",
+        "relighting"
+      ],
+      "year": 2024,
+      "title": "Photon Field Networks for Dynamic Real-Time Volumetric Global Illumination",
+      "creators": [
+        "David Bauer",
+        "Qi Wu",
+        "Kwan-Liu Ma"
+      ],
+      "venue": "IEEE TVCG (IEEE VIS 2023), pp. 975–985",
+      "url": "https://arxiv.org/abs/2304.07338",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2023.3327107",
+      "related_url": "",
+      "note": "By the gscache authors. Phase-function-aware, multi-light neural fields of indirect volumetric illumination, trained in seconds from precomputed photon caches and queried by a neural path tracer at interactive rates. Background for stage 3 direction 1 (lighting precomputed per state and kept apart from material).",
+      "arxiv": "2304.07338",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2304.07338"
+      ],
+      "archive": {
+        "path": "pdfs/paper/photon-field-networks.pdf",
+        "bytes": 29746762,
+        "sha256": "a66c339db50641367b2ff600844a04b726321089d18cceefad2f1f6d0d6d97df"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2304.07338",
+        "source_title": "Photon Field Networks for Dynamic Real-Time Volumetric Global Illumination",
+        "page_title": "[2304.07338] Photon Field Networks for Dynamic Real-Time Volumetric Global Illumination",
+        "source_creators": [
+          "Bauer, David",
+          "Wu, Qi",
+          "Ma, Kwan-Liu"
+        ],
+        "source_venue": "",
+        "source_date": "2023/04/14",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2304.07338",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "dvr-precomputed-photon-mapping",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "volume",
+        "relighting"
+      ],
+      "year": 2013,
+      "title": "Real-Time Volume Rendering in Dynamic Lighting Environments Using Precomputed Photon Mapping",
+      "creators": [
+        "Yubo Zhang",
+        "Zhao Dong",
+        "Kwan-Liu Ma"
+      ],
+      "venue": "IEEE TVCG, pp. 1317–1330",
+      "url": "https://doi.org/10.1109/TVCG.2013.17",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2013.17",
+      "related_url": "",
+      "note": "Precomputed radiance transfer for volumes built on volumetric photon mapping: multiple scattering and volumetric shadows under changing environment light at real-time rates. The classic precedent for relighting a fixed volume from precomputed transport (LGT direction 1, low-frequency-lights). Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/6461883/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "transfer-function-star",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "volume"
+      ],
+      "year": 2016,
+      "title": "State of the Art in Transfer Functions for Direct Volume Rendering",
+      "creators": [
+        "Patric Ljung",
+        "Jens Krüger",
+        "Eduard Gröller",
+        "Markus Hadwiger",
+        "Charles D. Hansen",
+        "Anders Ynnerman"
+      ],
+      "venue": "Computer Graphics Forum (EuroVis STAR), pp. 669–691",
+      "url": "https://doi.org/10.1111/cgf.12934",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.12934",
+      "doi": "10.1111/cgf.12934",
+      "related_url": "",
+      "note": "Reference survey of transfer functions: dimensionality, derived attributes, automation and user interfaces. Background for the presets of EVA-02 and the transfer-function edits of LIV-02.",
+      "pdf_candidates": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.12934"
+      ],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02",
+        "pdf_attempts": {
+          "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.12934": "HTTP 403"
+        }
+      }
+    },
+    {
+      "id": "differentiable-dvr",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "volume",
+        "math"
+      ],
+      "year": 2022,
+      "title": "Differentiable Direct Volume Rendering",
+      "creators": [
+        "Sebastian Weiss",
+        "Rüdiger Westermann"
+      ],
+      "venue": "IEEE TVCG (IEEE VIS 2021), pp. 562–572",
+      "url": "https://arxiv.org/abs/2107.12672",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2021.3114769",
+      "related_url": "",
+      "note": "Gradients of a DVR image with respect to every continuous parameter at constant memory (analytic inversion of the blending). Demonstrated for viewpoint selection and for fitting a transfer function to images. Relevant to matching the baseline tool's transfer function to the project's (EVA-15) and to choosing training views; Westermann's group, as cinematic-anatomy.",
+      "arxiv": "2107.12672",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2107.12672"
+      ],
+      "archive": {
+        "path": "pdfs/paper/differentiable-dvr.pdf",
+        "bytes": 14680814,
+        "sha256": "20fce99fec9cb732c25069b3694d317054ed85e56d5a3afb4586a4c4fe1e41b2"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2107.12672",
+        "source_title": "Differentiable Direct Volume Rendering",
+        "page_title": "[2107.12672] Differentiable Direct Volume Rendering",
+        "source_creators": [
+          "Weiss, Sebastian",
+          "Westermann, Rüdiger"
+        ],
+        "source_venue": "",
+        "source_date": "2021/07/27",
+        "source_doi": "10.1109/TVCG.2021.3114769",
+        "discovered_pdf": "https://arxiv.org/pdf/2107.12672",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "vtkjs-cinematic",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "volume",
+        "evaluation",
+        "xr"
+      ],
+      "year": 2022,
+      "title": "Interactive, in-browser cinematic volume rendering of medical images",
+      "creators": [
+        "Jiayi Xu",
+        "Gaspard Thevenon",
+        "Timothee Chabat",
+        "Matthew McCormick",
+        "Forrest Li",
+        "Tom Birdsong",
+        "Ken Martin",
+        "Yueh Lee",
+        "Stephen Aylward"
+      ],
+      "venue": "Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization, pp. 1019–1026",
+      "url": "https://doi.org/10.1080/21681163.2022.2145239",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10292767/pdf/nihms-1857598.pdf",
+      "doi": "10.1080/21681163.2022.2145239",
+      "related_url": "",
+      "note": "Open-source cinematic volume rendering in vtk.js with WebXR support, plus two studies of speed and quality of the techniques on medical data. A candidate baseline or comparison tool for EVA-13 and EVA-16 next to vtk-volume, and a WebXR data point for D-06. Open access (CC BY).",
+      "pdf_candidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10292767/pdf/nihms-1857598.pdf"
+      ],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02",
+        "pdf_attempts": {
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10292767/pdf/nihms-1857598.pdf": "response is not a PDF"
+        }
+      }
+    },
+    {
+      "id": "env-synced-mr-dvr",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "xr",
+        "volume",
+        "relighting"
+      ],
+      "year": 2023,
+      "title": "Realistic Volume Rendering with Environment-Synced Illumination in Mixed Reality",
+      "creators": [
+        "Haojie Cheng",
+        "Chunxiao Xu",
+        "Xujing Chen",
+        "Zhenxin Chen",
+        "Jiajun Wang",
+        "Lingxiao Zhao"
+      ],
+      "venue": "IEEE ISMAR 2023 Adjunct, pp. 423–428",
+      "url": "https://arxiv.org/abs/2309.01916",
+      "pdf_url": "",
+      "doi": "10.1109/ISMAR-Adjunct60411.2023.00090",
+      "related_url": "",
+      "note": "Zhao group. Monte Carlo DVR shown on an MR headset, lit by a captured HDR panorama, with a spatiotemporal denoiser that reuses earlier frames and the other eye's image. A case of path tracing driven straight to an HMD, which spec file 02 argues is too costly for standalone headsets; check its hardware and frame rates when making that argument.",
+      "arxiv": "2309.01916",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2309.01916"
+      ],
+      "archive": {
+        "path": "pdfs/paper/env-synced-mr-dvr.pdf",
+        "bytes": 10655782,
+        "sha256": "2e846dd414afc63ae8c1ade0346245a95edbc90622befd52950e11b6ddbd434c"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2309.01916",
+        "source_title": "Realistic Volume Rendering with Environment-Synced Illumination in Mixed Reality",
+        "page_title": "[2309.01916] Realistic Volume Rendering with Environment-Synced Illumination in Mixed Reality",
+        "source_creators": [
+          "Cheng, Haojie",
+          "Xu, Chunxiao",
+          "Chen, Xujing",
+          "Chen, Zhenxin",
+          "Wang, Jiajun",
+          "Zhao, Lingxiao"
+        ],
+        "source_venue": "",
+        "source_date": "2023/09/05",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2309.01916",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "neural-volume-light-inference",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "volume",
+        "live"
+      ],
+      "year": 2026,
+      "title": "Real-Time Volumetric Light Transport Inference without a Path",
+      "creators": [
+        "Ludwic Leonard",
+        "Rüdiger Westermann"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.12103",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Posted 2026-11-09. Infers fully integrated multiple-scattering radiance in image space from cheap primary-ray and environment features with an attention-augmented network, without path-traced input; shown on clouds. If it transfers to medical volumes it could replace denoised path tracing for fast stage 2 update views. Check before relying on it.",
+      "arxiv": "2611.12103",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2611.12103"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/neural-volume-light-inference.pdf",
+        "bytes": 11410414,
+        "sha256": "d066637db5cdcccadc678ef26644e8edfd0be314876719e78c2226dbb4ff9b7d"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2611.12103",
+        "source_title": "Real-Time Volumetric Light Transport Inference without a Path",
+        "page_title": "[2611.12103] Real-Time Volumetric Light Transport Inference without a Path",
+        "source_creators": [
+          "Leonard, Ludwic",
+          "Westermann, Ruediger"
+        ],
+        "source_venue": "",
+        "source_date": "2026/11/09",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2611.12103",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
       "id": "gsplat-paper",
       "format": "paper",
       "priority": 1,
@@ -2610,7 +3613,7 @@
       "venue": "SIGGRAPH Asia",
       "url": "https://arxiv.org/abs/2406.15643",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1145/3680528.3687694",
       "related_url": "https://humansensinglab.github.io/taming-3dgs/",
       "note": "Budget-aware controlled densification and training speed. Compare the result at identical point count before attributing improvements to compression.",
       "arxiv": "2406.15643",
@@ -2670,7 +3673,7 @@
       "venue": "NeurIPS",
       "url": "https://arxiv.org/abs/2404.09591",
       "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/93be245fce00a9bb2333c17ceae4b732-Paper-Conference.pdf",
-      "doi": "",
+      "doi": "10.52202/079017-2573",
       "related_url": "",
       "note": "Read relocation and cap on total population for a different starting point in budget-controlled gsplat training.",
       "arxiv": "2404.09591",
@@ -2729,7 +3732,7 @@
       "venue": "CVPR",
       "url": "https://arxiv.org/abs/2406.10219",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1109/CVPR52734.2025.00558",
       "related_url": "https://pup3dgs.github.io/",
       "note": "A sensitivity-based pruning baseline. Test whether thin and translucent structures risk losing support at low budgets.",
       "arxiv": "2406.10219",
@@ -2839,7 +3842,7 @@
       "venue": "CVPR",
       "url": "https://arxiv.org/abs/2311.16493",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1109/CVPR52733.2024.01839",
       "related_url": "https://niujinshuchong.github.io/mip-splatting/",
       "note": "Explains size changes and filtering across focal lengths and viewing distances. Relevant to orbit-to-close-up tests.",
       "arxiv": "2311.16493",
@@ -2895,7 +3898,7 @@
       "venue": "ACM TOG / SIGGRAPH",
       "url": "https://arxiv.org/abs/2402.00525",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1145/3658187",
       "related_url": "https://github.com/r4dl/StopThePop",
       "note": "Reference for temporal popping and view-inconsistent ordering. Compare per-eye and shared sorting on overlapping translucent tissue.",
       "arxiv": "2402.00525",
@@ -3119,7 +4122,7 @@
       "venue": "ACM TOG / SIGGRAPH Asia",
       "url": "https://arxiv.org/abs/2407.07090",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1145/3687934",
       "related_url": "https://github.com/nv-tlabs/3dgrut",
       "note": "Reference for ray/primitive integration and secondary visibility if exploring edit-consistent light transport.",
       "arxiv": "2407.07090",
@@ -3179,7 +4182,7 @@
       "venue": "CVPR",
       "url": "https://arxiv.org/abs/2412.12507",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1109/CVPR52734.2025.02425",
       "related_url": "https://github.com/nv-tlabs/3dgrut",
       "note": "Projection with the unscented transform and a rasterization/ray-tracing hybrid. Useful for camera distortions and secondary rays.",
       "arxiv": "2412.12507",
@@ -3299,7 +4302,7 @@
       "venue": "ICCV",
       "url": "https://arxiv.org/abs/2410.01804",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1109/ICCV51701.2025.00469",
       "related_url": "",
       "note": "Ellipsoid ray integration as an alternative representation. Use its treatment of intersections and absorption as background.",
       "arxiv": "2410.01804",
@@ -3360,7 +4363,7 @@
       "venue": "ECCV",
       "url": "https://arxiv.org/abs/2311.16043",
       "pdf_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06121.pdf",
-      "doi": "",
+      "doi": "10.1007/978-3-031-72995-9_5",
       "related_url": "",
       "note": "Reference for factorized surface appearance and visibility. Medical volumes additionally require participating-media transport.",
       "arxiv": "2311.16043",
@@ -3417,7 +4420,7 @@
       "venue": "CVPR",
       "url": "https://arxiv.org/abs/2311.16473",
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liang_GS-IR_3D_Gaussian_Splatting_for_Inverse_Rendering_CVPR_2024_paper.pdf",
-      "doi": "",
+      "doi": "10.1109/CVPR52733.2024.02045",
       "related_url": "",
       "note": "Useful for illumination/appearance decomposition and occlusion features in optional stage 3.",
       "arxiv": "2311.16473",
@@ -3453,6 +4456,634 @@
       }
     },
     {
+      "id": "mini-splatting",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "splats"
+      ],
+      "year": 2024,
+      "title": "Mini-Splatting: Representing Scenes with a Constrained Number of Gaussians",
+      "creators": [
+        "Guangchi Fang",
+        "Bing Wang"
+      ],
+      "venue": "ECCV 2024 (LNCS), pp. 165–181",
+      "url": "https://arxiv.org/abs/2403.14166",
+      "pdf_url": "",
+      "doi": "10.1007/978-3-031-72980-5_10",
+      "related_url": "",
+      "note": "Addresses FIT-03 directly: quality at a constrained Gaussian count. Densification by blur split and depth reinitialisation, simplification by intersection-preserving and sampling, all inside the standard rasteriser. Cited by multilayer-anatomy and hybrid-foveated. A baseline to compare with label-allocation and exact-budget-fastgs.",
+      "arxiv": "2403.14166",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2403.14166"
+      ],
+      "archive": {
+        "path": "pdfs/paper/mini-splatting.pdf",
+        "bytes": 9764042,
+        "sha256": "11debfff82395f3d87aa4aa799d1e2bfc4cadab13e4d06ca7ce564735716fdae"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2403.14166",
+        "source_title": "Mini-Splatting: Representing Scenes with a Constrained Number of Gaussians",
+        "page_title": "[2403.14166] Mini-Splatting: Representing Scenes with a Constrained Number of Gaussians",
+        "source_creators": [
+          "Fang, Guangchi",
+          "Wang, Bing"
+        ],
+        "source_venue": "",
+        "source_date": "2024/03/21",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2403.14166",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "exact-budget-fastgs",
+      "format": "preprint",
+      "priority": 2,
+      "topics": [
+        "splats"
+      ],
+      "year": 2026,
+      "title": "Exact primitive budgeting for fast 3D Gaussian splatting",
+      "creators": [
+        "Fusheng Wang",
+        "Luting Shi",
+        "Mingyu Sun",
+        "Xing Li",
+        "Chao He",
+        "Qiaofeng Au",
+        "Zhibo Rao"
+      ],
+      "venue": "SSRN preprint (Elsevier), not peer reviewed",
+      "url": "https://doi.org/10.2139/ssrn.7471142",
+      "pdf_url": "",
+      "doi": "10.2139/ssrn.7471142",
+      "related_url": "",
+      "note": "HAB-FastGS: a budget layer that makes FastGS finish at an exact prescribed Gaussian count (capped pruning during densification, an exact cut before training ends, a population floor). An 18% count cut costs 0.016–0.273 dB PSNR; preregistered held-out checks pass for PSNR and SSIM but not for LPIPS, training time or speed. A concrete mechanism for the open budget-enforcement decision (spec file 08, FIT-02, FIT-03) and an example of honest reporting.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "lightgaussian",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2024,
+      "title": "LightGaussian: Unbounded 3D Gaussian Compression with 15x Reduction and 200+ FPS",
+      "creators": [
+        "Fan, Zhiwen",
+        "Wang, Kevin",
+        "Wen, Kairun",
+        "Zhu, Zehao",
+        "Xu, Dejia",
+        "Wang, Zhangyang"
+      ],
+      "venue": "NeurIPS 2024",
+      "url": "https://arxiv.org/abs/2311.17245",
+      "pdf_url": "",
+      "doi": "10.52202/079017-4447",
+      "related_url": "",
+      "note": "The 3DGS paper most often referenced by catalogued sources yet missing from the catalogue (13 links). Global-significance pruning with recovery, distillation of SH to a lower degree and vector quantisation: about 15× smaller and faster. A standard pruning baseline for FIT-03 and package size (PKG).",
+      "arxiv": "2311.17245",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2311.17245"
+      ],
+      "archive": {
+        "path": "pdfs/paper/lightgaussian.pdf",
+        "bytes": 12954089,
+        "sha256": "803219bf205d0142621b1ac5339f8d918d3f883f814559f6336b8bfdec5ca634"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2311.17245",
+        "source_title": "LightGaussian: Unbounded 3D Gaussian Compression with 15x Reduction and 200+ FPS",
+        "page_title": "[2311.17245] LightGaussian: Unbounded 3D Gaussian Compression with 15x Reduction and 200+ FPS",
+        "source_creators": [
+          "Fan, Zhiwen",
+          "Wang, Kevin",
+          "Wen, Kairun",
+          "Zhu, Zehao",
+          "Xu, Dejia",
+          "Wang, Zhangyang"
+        ],
+        "source_venue": "",
+        "source_date": "2023/11/28",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2311.17245",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "compressed-3dgs",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2024,
+      "title": "Compressed 3D Gaussian Splatting for Accelerated Novel View Synthesis",
+      "creators": [
+        "Niedermayr, Simon",
+        "Stumpfegger, Josef",
+        "Westermann, Rüdiger"
+      ],
+      "venue": "CVPR 2024",
+      "url": "https://arxiv.org/abs/2401.02436",
+      "pdf_url": "",
+      "doi": "10.1109/CVPR52733.2024.00985",
+      "related_url": "",
+      "note": "By Niedermayr and Westermann, first and last authors of cinematic-anatomy. Sensitivity-aware vector clustering with quantisation-aware training, up to 31× compression, and hardware-rasterised rendering on lightweight GPUs up to 4× faster than a compute pipeline. The compression and renderer behind web-splat; read for PKG and for the renderer choice (D-06).",
+      "arxiv": "2401.02436",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2401.02436"
+      ],
+      "archive": {
+        "path": "pdfs/paper/compressed-3dgs.pdf",
+        "bytes": 40818772,
+        "sha256": "fe7cf24096cb569eb00aebccc0ade9685f97cb298e1e1668da81e3d608cff4a1"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2401.02436",
+        "source_title": "Compressed 3D Gaussian Splatting for Accelerated Novel View Synthesis",
+        "page_title": "[2401.02436] Compressed 3D Gaussian Splatting for Accelerated Novel View Synthesis",
+        "source_creators": [
+          "Niedermayr, Simon",
+          "Stumpfegger, Josef",
+          "Westermann, Rüdiger"
+        ],
+        "source_venue": "",
+        "source_date": "2023/11/17",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2401.02436",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "reduced-3dgs",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2024,
+      "title": "Reducing the Memory Footprint of 3D Gaussian Splatting",
+      "creators": [
+        "Panagiotis Papantonakis",
+        "Georgios Kopanas",
+        "Bernhard Kerbl",
+        "Alexandre Lanvin",
+        "George Drettakis"
+      ],
+      "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques (I3D 2024)",
+      "url": "https://arxiv.org/abs/2406.17074",
+      "pdf_url": "",
+      "doi": "10.1145/3651282",
+      "related_url": "",
+      "note": "Halves the primitive count with resolution-aware pruning, chooses the SH degree per Gaussian and quantises with codebooks and half floats: 27× smaller on disk and 1.7× faster, with download times measured on a mobile device. The per-Gaussian SH degree is a direct way to reduce view dependence on the headset (EVA-09).",
+      "arxiv": "2406.17074",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2406.17074"
+      ],
+      "archive": {
+        "path": "pdfs/paper/reduced-3dgs.pdf",
+        "bytes": 43136795,
+        "sha256": "cac03a148313b016db2bbc5636366b023d88338fcca70886e3b71f3c9f00b611"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2406.17074",
+        "source_title": "Reducing the Memory Footprint of 3D Gaussian Splatting",
+        "page_title": "[2406.17074] Reducing the Memory Footprint of 3D Gaussian Splatting",
+        "source_creators": [
+          "Papantonakis, Panagiotis",
+          "Kopanas, Georgios",
+          "Kerbl, Bernhard",
+          "Lanvin, Alexandre",
+          "Drettakis, George"
+        ],
+        "source_venue": "",
+        "source_date": "2024/06/24",
+        "source_doi": "10.1145/3651282",
+        "discovered_pdf": "https://arxiv.org/pdf/2406.17074",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "budgetgs",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "splats",
+        "live"
+      ],
+      "year": 2026,
+      "title": "BudgetGS: Region-aware progressive Gaussian selection for budget-adaptive 3D Gaussian splatting",
+      "creators": [
+        "Jiale Li",
+        "Lijun Xu"
+      ],
+      "venue": "Computers & Graphics",
+      "url": "https://doi.org/10.1016/j.cag.2026.104798",
+      "pdf_url": "",
+      "doi": "10.1016/j.cag.2026.104798",
+      "related_url": "",
+      "note": "Found through Crossref (Elsevier records). Neither Crossref nor OpenAlex has an abstract and the article is closed access, so only the title is known: region-aware, progressive selection of Gaussians to meet a budget. Possibly relevant to FIT-03 and to coarse-first updates (LIV-06); read before citing.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://linkinghub.elsevier.com/retrieve/pii/S0097849326002712",
+        "source_title": "",
+        "page_title": "Redirecting",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "hybrid-transparency-3dgs",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2025,
+      "title": "Efficient Perspective-Correct 3D Gaussian Splatting Using Hybrid Transparency",
+      "creators": [
+        "Florian Hahlbohm",
+        "Fabian Friederichs",
+        "Tim Weyrich",
+        "Linus Franke",
+        "Moritz Kappel",
+        "Susana Castillo",
+        "Marc Stamminger",
+        "Martin Eisemann",
+        "Marcus Magnor"
+      ],
+      "venue": "Computer Graphics Forum (2025)",
+      "url": "https://arxiv.org/abs/2410.08129",
+      "pdf_url": "",
+      "doi": "10.1111/cgf.70014",
+      "related_url": "",
+      "note": "Per-pixel hybrid transparency instead of a global sort, and perspective-correct evaluation of 3D Gaussians without matrix inversion: removes popping from sort-order changes, up to 2× faster rendering and optimisation at equal or better quality. Directly about the popping and eye-to-eye inconsistency of semi-transparent anatomy listed in spec file 02; compare with stopthepop. Open access (CC BY).",
+      "arxiv": "2410.08129",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2410.08129"
+      ],
+      "archive": {
+        "path": "pdfs/paper/hybrid-transparency-3dgs.pdf",
+        "bytes": 14011575,
+        "sha256": "f42b1c7541590a0121efbcc1827c52dc6ccc2eef77d28de46e45047c3727c104"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2410.08129",
+        "source_title": "Efficient Perspective-Correct 3D Gaussian Splatting Using Hybrid Transparency",
+        "page_title": "[2410.08129] Efficient Perspective-Correct 3D Gaussian Splatting Using Hybrid Transparency",
+        "source_creators": [
+          "Hahlbohm, Florian",
+          "Friederichs, Fabian",
+          "Weyrich, Tim",
+          "Franke, Linus",
+          "Kappel, Moritz",
+          "Castillo, Susana",
+          "Stamminger, Marc",
+          "Eisemann, Martin",
+          "Magnor, Marcus"
+        ],
+        "source_venue": "",
+        "source_date": "2024/10/10",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2410.08129",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "does-3dgs-need-volumetric",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "splats",
+        "math",
+        "volume"
+      ],
+      "year": 2025,
+      "title": "Does 3D Gaussian Splatting Need Accurate Volumetric Rendering?",
+      "creators": [
+        "Adam Celarek",
+        "Georgios Kopanas",
+        "George Drettakis",
+        "Michael Wimmer",
+        "Bernhard Kerbl"
+      ],
+      "venue": "Computer Graphics Forum (2025)",
+      "url": "https://doi.org/10.1111/cgf.70032",
+      "pdf_url": "https://arxiv.org/pdf/2502.19318",
+      "doi": "10.1111/cgf.70032",
+      "related_url": "",
+      "note": "Analyses each approximation 3DGS makes with respect to volume rendering theory. More exact volumetric rendering helps when there are few primitives; with many Gaussians the approximations win. Relevant to the mathematics chapter and to tight headset budgets, which sit in the low-count regime (G1). Open access (CC BY).",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2502.19318"
+      ],
+      "archive": {
+        "path": "pdfs/paper/does-3dgs-need-volumetric.pdf",
+        "bytes": 6109104,
+        "sha256": "2f63dd8555c9d1c2cec34f17058af620a27be1279ca0e7e0ac2371648bced1d4"
+      },
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "steadysplats",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "splats",
+        "xr"
+      ],
+      "year": 2026,
+      "title": "SteadySplats: Resampling of Low-Variance Gaussians for High-Fidelity Stochastic Rendering",
+      "creators": [
+        "Windisch, Felix",
+        "Köhler, Thomas",
+        "Radl, Lukas",
+        "Wyman, Chris",
+        "Kopanas, Georgios",
+        "Kerbl, Bernhard",
+        "Steinberger, Markus"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2610.05576",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Makes sorting-free stochastic transparency practical for 3DGS: spatial and temporal resampling plus a colour regulariser, 13 dB above earlier stochastic methods at one sample per pixel and converging to sorted 3DGS. A route around per-frame sorting cost on headsets (spec file 05).",
+      "arxiv": "2610.05576",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2610.05576"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/steadysplats.pdf",
+        "bytes": 35417797,
+        "sha256": "9946a1e3c70aa812cb237a73f4581c8cb00a6c08ee718fbf872b38d48698c218"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2610.05576",
+        "source_title": "SteadySplats: Resampling of Low-Variance Gaussians for High-Fidelity Stochastic Rendering",
+        "page_title": "[2610.05576] SteadySplats: Resampling of Low-Variance Gaussians for High-Fidelity Stochastic Rendering",
+        "source_creators": [
+          "Windisch, Felix",
+          "Köhler, Thomas",
+          "Radl, Lukas",
+          "Wyman, Chris",
+          "Kopanas, Georgios",
+          "Kerbl, Bernhard",
+          "Steinberger, Markus"
+        ],
+        "source_venue": "",
+        "source_date": "2026/10/04",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2610.05576",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "prtgs",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "relighting",
+        "splats"
+      ],
+      "year": 2024,
+      "title": "PRTGS: Precomputed Radiance Transfer of Gaussian Splats for Real-Time High-Quality Relighting",
+      "creators": [
+        "Guo, Yijia",
+        "Bai, Yuanxi",
+        "Hu, Liwen",
+        "Guo, Ziyi",
+        "Liu, Mianzhi",
+        "Cai, Yu",
+        "Huang, Tiejun",
+        "Ma, Lei"
+      ],
+      "venue": "ACM Multimedia 2024, pp. 5112–5120",
+      "url": "https://arxiv.org/abs/2408.03538",
+      "pdf_url": "",
+      "doi": "10.1145/3664647.3680893",
+      "related_url": "",
+      "note": "Precomputed radiance transfer stored per Gaussian: soft shadows and interreflections under low-frequency dynamic light at 30+ fps and 1080p. The Gaussian counterpart of low-frequency-lights and a concrete form of stage 3 direction 1 (a transfer term kept per Gaussian).",
+      "arxiv": "2408.03538",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2408.03538"
+      ],
+      "archive": {
+        "path": "pdfs/paper/prtgs.pdf",
+        "bytes": 2667916,
+        "sha256": "0343232dab01d111420145a3511aba709d0a205a9fae0073bcb9e633dc738a1d"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2408.03538",
+        "source_title": "PRTGS: Precomputed Radiance Transfer of Gaussian Splats for Real-Time High-Quality Relighting",
+        "page_title": "[2408.03538] PRTGS: Precomputed Radiance Transfer of Gaussian Splats for Real-Time High-Quality Relighting",
+        "source_creators": [
+          "Guo, Yijia",
+          "Bai, Yuanxi",
+          "Hu, Liwen",
+          "Guo, Ziyi",
+          "Liu, Mianzhi",
+          "Cai, Yu",
+          "Huang, Tiejun",
+          "Ma, Lei"
+        ],
+        "source_venue": "",
+        "source_date": "2024/08/07",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2408.03538",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "liverelight",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "relighting",
+        "live",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "LiveRelight: Sub-Second Global Illumination Editing for Gaussian Interiors",
+      "creators": [
+        "Rothenberger, Noah",
+        "Verbin, Dor",
+        "Belongie, Serge",
+        "Kerbl, Bernhard"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34226",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "https://liverelight.github.io/",
+      "note": "Posted 2026-11-25, after the first pass. Precomputes geometric light exchange rather than lighting responses, so changes to emitters and reflectance re-solve in under a second: 5 dB above path-traced editing at up to 1000× lower latency, on 2D Gaussians of indoor scenes. The idea, precomputing transport rather than illumination, maps onto LGT-01; it is surface-based, so volumes would need another proxy.",
+      "arxiv": "2611.34226",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2611.34226"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/liverelight.pdf",
+        "bytes": 50232309,
+        "sha256": "82a74f8febc46d024318e0f4a194eb3db65e404e1f3bedaa544b4367fd97454e"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2611.34226",
+        "source_title": "LiveRelight: Sub-Second Global Illumination Editing for Gaussian Interiors",
+        "page_title": "[2611.34226] LiveRelight: Sub-Second Global Illumination Editing for Gaussian Interiors",
+        "source_creators": [
+          "Rothenberger, Noah",
+          "Verbin, Dor",
+          "Belongie, Serge",
+          "Kerbl, Bernhard"
+        ],
+        "source_venue": "",
+        "source_date": "2026/11/25",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2611.34226",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "neural-render-proxies",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "relighting"
+      ],
+      "year": 2026,
+      "title": "Neural Render Proxies for Interactive and Differentiable Lighting",
+      "creators": [
+        "Sancho, Sergio",
+        "Rath, Alexander",
+        "Manzi, Marco",
+        "Chang, Pascal",
+        "Bermano, Amit H.",
+        "Nowrouzezahrai, Derek",
+        "Gross, Markus",
+        "Papas, Marios"
+      ],
+      "venue": "Computer Graphics Forum (EGSR 2026), accepted per the arXiv comment",
+      "url": "https://arxiv.org/abs/2611.17185",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "From one light-agnostic render pass it stores path samples and trains a small per-scene network from light parameters to pixels: 30–60 Hz relighting close to path tracing. The camera is fixed, which rules it out for VR as is, but separating path sampling from emission is relevant to stage 3 direction 3 (lighting-only server updates).",
+      "arxiv": "2611.17185",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2611.17185"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/neural-render-proxies.pdf",
+        "bytes": 14326753,
+        "sha256": "bec1c197f4681e0e3758662a1fc31c91cb094e71da47c5cc0837f76690a5ef4c"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2611.17185",
+        "source_title": "Neural Render Proxies for Interactive and Differentiable Lighting",
+        "page_title": "[2611.17185] Neural Render Proxies for Interactive and Differentiable Lighting",
+        "source_creators": [
+          "Sancho, Sergio",
+          "Rath, Alexander",
+          "Manzi, Marco",
+          "Chang, Pascal",
+          "Bermano, Amit H.",
+          "Nowrouzezahrai, Derek",
+          "Gross, Markus",
+          "Papas, Marios"
+        ],
+        "source_venue": "",
+        "source_date": "2026/11/12",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2611.17185",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "diffusionshadow",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "relighting",
+        "volume"
+      ],
+      "year": 2026,
+      "title": "DiffusionShadow: Diffusion-based Shadow Caching for Neural Volume Rendering",
+      "creators": [
+        "Tung, Kai-Chen",
+        "Wu, Qi",
+        "Bauer, David",
+        "Han, Mengjiao",
+        "Rizzi, Silvio",
+        "Ma, Kwan-Liu"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2609.30658",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "From the gscache and photon-field-networks group. Compresses many precomputed shadow volumes, one per light direction, into a diffusion model conditioned on direction. Relevant only as a way to store many precomputed lighting states (LGT direction 1).",
+      "arxiv": "2609.30658",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2609.30658"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/diffusionshadow.pdf",
+        "bytes": 1183026,
+        "sha256": "3a67684dae9321d95171cec68cbb03955f012eb04ab33c299afed0c5dc9ec906"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2609.30658",
+        "source_title": "DiffusionShadow: Diffusion-based Shadow Caching for Neural Volume Rendering",
+        "page_title": "[2609.30658] DiffusionShadow: Diffusion-based Shadow Caching for Neural Volume Rendering",
+        "source_creators": [
+          "Tung, Kai-Chen",
+          "Wu, Qi",
+          "Bauer, David",
+          "Han, Mengjiao",
+          "Rizzi, Silvio",
+          "Ma, Kwan-Liu"
+        ],
+        "source_venue": "",
+        "source_date": "2026/09/25",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2609.30658",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
       "id": "vrsplat",
       "format": "paper",
       "priority": 1,
@@ -3473,7 +5104,7 @@
       "venue": "I3D",
       "url": "https://arxiv.org/abs/2505.10144",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1145/3728311",
       "related_url": "https://ceka.cc/VRSplat/",
       "note": "Stereo-specific renderer and frame-time comparison. Check device, rasterizer, scene density and temporal stability when transferring results.",
       "arxiv": "2505.10144",
@@ -3527,7 +5158,7 @@
       "venue": "UIST",
       "url": "https://arxiv.org/abs/2610.26338",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1145/3830398.3830681",
       "related_url": "https://splatxr.github.io/",
       "note": "Recent standalone toolkit for layered interaction and benchmarking. Useful for the Unity/WebXR route decision even though most scenes are outside medical imaging.",
       "arxiv": "2610.26338",
@@ -3756,7 +5387,7 @@
     },
     {
       "id": "nebula",
-      "format": "preprint",
+      "format": "paper",
       "priority": 2,
       "topics": [
         "live",
@@ -3775,10 +5406,10 @@
         "Leng, Jingwen",
         "Feng, Yu"
       ],
-      "venue": "arXiv, venue unconfirmed",
+      "venue": "ASPLOS 2026 (published title: Nebula: Infinite-Scale 3D Gaussian Splatting in VR via Collaborative Rendering and Accelerated Stereo Rasterization)",
       "url": "https://arxiv.org/abs/2512.20495",
       "pdf_url": "",
-      "doi": "",
+      "doi": "10.1145/3779212.3790190",
       "related_url": "",
       "note": "Investigate client/server task splitting and acceleration of stereo rendering for stage 2.",
       "arxiv": "2512.20495",
@@ -3786,7 +5417,7 @@
         "https://arxiv.org/pdf/2512.20495"
       ],
       "archive": {
-        "path": "pdfs/preprint/nebula.pdf",
+        "path": "pdfs/paper/nebula.pdf",
         "bytes": 8024551,
         "sha256": "f69941e579aa491067d8e7aae2c7601bf6a7705d7f4947ad44ba371a54fb08a4",
         "url": "https://arxiv.org/pdf/2512.20495",
@@ -4394,6 +6025,500 @@
         "source_doi": "",
         "discovered_pdf": "",
         "checked_on": "2026-11-27"
+      }
+    },
+    {
+      "id": "vr-splatting",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2025,
+      "title": "VR-Splatting: Foveated Radiance Field Rendering via 3D Gaussian Splatting and Neural Points",
+      "creators": [
+        "Linus Franke",
+        "Laura Fink",
+        "Marc Stamminger"
+      ],
+      "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques (2025)",
+      "url": "https://arxiv.org/abs/2410.17932",
+      "pdf_url": "",
+      "doi": "10.1145/3728302",
+      "related_url": "",
+      "note": "Foveated VR: few smooth Gaussians in the periphery, neural points with a CNN in the fovea; a user study clearly preferred it to a VR-ready 3DGS configuration. Read for the perceptual case for a smaller peripheral budget (EVA-09) and alongside hybrid-foveated.",
+      "arxiv": "2410.17932",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2410.17932"
+      ],
+      "archive": {
+        "path": "pdfs/paper/vr-splatting.pdf",
+        "bytes": 31303124,
+        "sha256": "93e1df82333e8358448316bccda98b30a60fdd8ab08f2686713be1f1b65d1898"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2410.17932",
+        "source_title": "VR-Splatting: Foveated Radiance Field Rendering via 3D Gaussian Splatting and Neural Points",
+        "page_title": "[2410.17932] VR-Splatting: Foveated Radiance Field Rendering via 3D Gaussian Splatting and Neural Points",
+        "source_creators": [
+          "Franke, Linus",
+          "Fink, Laura",
+          "Stamminger, Marc"
+        ],
+        "source_venue": "",
+        "source_date": "2024/10/23",
+        "source_doi": "10.1145/3728302",
+        "discovered_pdf": "https://arxiv.org/pdf/2410.17932",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "radiance-fields-xr-survey",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "splats"
+      ],
+      "year": 2025,
+      "title": "Radiance Fields in XR: A Survey on How Radiance Fields are Envisioned and Addressed for XR Research",
+      "creators": [
+        "Ke Li",
+        "Mana Masuda",
+        "Susanne Schmidt",
+        "Shohei Mori"
+      ],
+      "venue": "IEEE TVCG (ISMAR 2025), pp. 9709–9719",
+      "url": "https://arxiv.org/abs/2508.04326",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2025.3616794",
+      "related_url": "",
+      "note": "Systematic survey of 365 radiance-field papers related to XR, 66 analysed in detail, with open gaps. Cites multilayer-anatomy. Use for the XR related-work section and to check the headset contribution against what XR research already covers.",
+      "arxiv": "2508.04326",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2508.04326"
+      ],
+      "archive": {
+        "path": "pdfs/paper/radiance-fields-xr-survey.pdf",
+        "bytes": 1442503,
+        "sha256": "9b5726e155f7bb14758697f5fd04d917ecd40ea71ced5c46d1939c0e9dc55b64"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2508.04326",
+        "source_title": "Radiance Fields in XR: A Survey on How Radiance Fields are Envisioned and Addressed for XR Research",
+        "page_title": "[2508.04326] Radiance Fields in XR: A Survey on How Radiance Fields are Envisioned and Addressed for XR Research",
+        "source_creators": [
+          "Li, Ke",
+          "Masuda, Mana",
+          "Schmidt, Susanne",
+          "Mori, Shohei"
+        ],
+        "source_venue": "",
+        "source_date": "2025/08/06",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2508.04326",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "efficient-vr-rendering-survey",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "xr"
+      ],
+      "year": 2025,
+      "title": "Efficient VR rendering: Survey on foveated, stereo, cloud, and low-power rendering techniques",
+      "creators": [
+        "Xiao Hu",
+        "Xiaolong Wu",
+        "Mingcong Ma",
+        "Xiang Xu",
+        "Yiping Gu",
+        "Gaoyuan Wang",
+        "Yanning Xu",
+        "Xiangxu Meng",
+        "Lu Wang"
+      ],
+      "venue": "Virtual Reality & Intelligent Hardware, pp. 421–452",
+      "url": "https://doi.org/10.1016/j.vrih.2025.08.003",
+      "pdf_url": "",
+      "doi": "10.1016/j.vrih.2025.08.003",
+      "related_url": "",
+      "note": "Survey of four levers for headset budgets: foveated, stereo (work shared between the eyes), cloud and low-power rendering. Background for spec file 05 and the headset-side savings measured in EVA-09. Open access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://linkinghub.elsevier.com/retrieve/pii/S2096579625000580",
+        "source_title": "",
+        "page_title": "Redirecting",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "gs-rendering-benchmark",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "evaluation"
+      ],
+      "year": 2025,
+      "title": "Benchmarking 3D Gaussian Splatting Rendering",
+      "creators": [
+        "Saichand Samudrala",
+        "Sushant Kondguli",
+        "Paul Gratz"
+      ],
+      "venue": "IEEE ISPASS 2025, pp. 227–238",
+      "url": "https://doi.org/10.1109/ISPASS64960.2025.00029",
+      "pdf_url": "",
+      "doi": "10.1109/ISPASS64960.2025.00029",
+      "related_url": "",
+      "note": "Systems-level profile of 3DGS rendering on three hardware platforms against mesh rendering: FPS, power, memory, utilisation, frame-time breakdown and performance counters. Concludes that 3DGS needs about 3× better FPS per watt for AR and VR targets. Read for what to record in EVA-17 to EVA-19. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/11096354/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "splats-under-pressure",
+      "format": "preprint",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "evaluation"
+      ],
+      "year": 2026,
+      "title": "Splats under Pressure: Exploring Performance-Energy Trade-offs in Real-Time 3D Gaussian Splatting under Constrained GPU Budgets",
+      "creators": [
+        "Muhammad Fahim Tajwar",
+        "Arthur Wuhrlin",
+        "Bhojan Anand"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2604.07177",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Emulates weaker GPU tiers on one high-end card by under-clocking and power capping, then measures FPS, power and energy per frame against splat count. A method for G2 when a device is not at hand, for example estimating tiers during the GTX 1060-only weeks (spec file 01). Check how well the emulation predicts real devices before using it.",
+      "arxiv": "2604.07177",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2604.07177"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/splats-under-pressure.pdf",
+        "bytes": 547676,
+        "sha256": "116d6459fec1e70ce1152858ac49a8e72d834fdd27227cebe28a1b5079ab77f7"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2604.07177",
+        "source_title": "Splats under Pressure: Exploring Performance-Energy Trade-offs in Real-Time 3D Gaussian Splatting under Constrained GPU Budgets",
+        "page_title": "[2604.07177] Splats under Pressure: Exploring Performance-Energy Trade-offs in Real-Time 3D Gaussian Splatting under Constrained GPU Budgets",
+        "source_creators": [
+          "Tajwar, Muhammad Fahim",
+          "Wuhrlin, Arthur",
+          "Anand, Bhojan"
+        ],
+        "source_venue": "",
+        "source_date": "2026/04/08",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2604.07177",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "vr-frame-rate-study",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "evaluation"
+      ],
+      "year": 2023,
+      "title": "Effect of Frame Rate on User Experience, Performance, and Simulator Sickness in Virtual Reality",
+      "creators": [
+        "Jialin Wang",
+        "Rongkai Shi",
+        "Wenxuan Zheng",
+        "Weijie Xie",
+        "Dominic Kao",
+        "Hai-Ning Liang"
+      ],
+      "venue": "IEEE TVCG (IEEE VR 2023), pp. 2478–2488",
+      "url": "https://doi.org/10.1109/TVCG.2023.3247057",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2023.3247057",
+      "related_url": "",
+      "note": "User study at 60, 90, 120 and 180 fps: 120 fps is a threshold for lower simulator sickness, and higher rates improve task performance. Evidence for the frame-rate targets per tier (spec file 05) and for discussing what 72 Hz costs in comfort (EVA-26). Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/10049694/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "tf-independent-vr-dvr",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "xr",
+        "volume"
+      ],
+      "year": 2021,
+      "title": "Transfer-Function-Independent Acceleration Structure for Volume Rendering in Virtual Reality",
+      "creators": [
+        "Balázs Faludi",
+        "Norbert Zentai",
+        "Marek Zelechowski",
+        "Azhar Zam",
+        "Georg Rauter",
+        "Mathias Griessen",
+        "Philippe C. Cattin"
+      ],
+      "venue": "High-Performance Graphics 2021 (Eurographics)",
+      "url": "https://diglib.eg.org/handle/10.2312/hpg20211279",
+      "pdf_url": "",
+      "doi": "10.2312/hpg.20211279",
+      "related_url": "",
+      "note": "Medical DVR in VR at the headset's native refresh rate with an acceleration structure that does not bake voxel opacity, so sudden opacity changes need no rebuild. The classic-rendering answer to edits in VR; cite with EVA-16 and where spec decisions D-05 and D-09 explain why the headset only splats. Found in the Eurographics library via DataCite.",
+      "pdf_candidates": [
+        "https://diglib.eg.org/bitstreams/a63bb43e-a582-4f36-b1d0-667595ab5abd/download"
+      ],
+      "archive": {
+        "path": "pdfs/paper/tf-independent-vr-dvr.pdf",
+        "bytes": 79419,
+        "sha256": "f6ea8a1dd1fa7c5435248b1a835aca3d3a34cc831bd99f85ce4308b201bdeced"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://diglib.eg.org/items/4ba7c057-275e-4652-ae0b-13c52d297e6b",
+        "source_title": "Transfer-Function-Independent Acceleration Structure for Volume Rendering in Virtual Reality",
+        "page_title": "Transfer-Function-Independent Acceleration Structure for Volume Rendering in Virtual Reality",
+        "source_creators": [
+          "Faludi, Balázs",
+          "Zentai, Norbert",
+          "Zelechowski, Marek",
+          "Zam, Azhar",
+          "Rauter, Georg",
+          "Griessen, Mathias",
+          "Cattin, Philippe C."
+        ],
+        "source_venue": "",
+        "source_date": "2021",
+        "source_doi": "",
+        "discovered_pdf": "https://diglib.eg.org/bitstreams/a63bb43e-a582-4f36-b1d0-667595ab5abd/download",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "borgvr",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "xr",
+        "volume"
+      ],
+      "year": 2025,
+      "title": "An Investigation of the Apple Vision Pro for Out-of-Core Ray-Guided Volume Rendering with BorgVR",
+      "creators": [
+        "Camilla Hrycak",
+        "Jens Krüger"
+      ],
+      "venue": "VMV 2025 (Eurographics)",
+      "url": "https://diglib.eg.org/handle/10.2312/vmv20251236",
+      "pdf_url": "",
+      "doi": "10.2312/vmv.20251236",
+      "related_url": "",
+      "note": "Bricked, ray-guided, out-of-core DVR with streaming, early ray termination and empty-space skipping on the Apple Vision Pro, interactive for gigabyte volumes. A measured classic-rendering data point on a standalone headset for EVA-16. Open access (CC BY).",
+      "pdf_candidates": [
+        "https://diglib.eg.org/bitstreams/3adcce20-93d7-4a53-bfe1-f23e00c863f0/download"
+      ],
+      "archive": {
+        "path": "pdfs/paper/borgvr.pdf",
+        "bytes": 21154219,
+        "sha256": "3e6d6e823da2cc2f8cb8e4b4aa9f8484ab5ef671c2b27d6fb1110c681a679d29"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://diglib.eg.org/items/cf15bee2-eb80-491f-a367-6fa480535d8d",
+        "source_title": "An Investigation of the Apple Vision Pro for Out-of-Core Ray-Guided Volume Rendering with BorgVR",
+        "page_title": "An Investigation of the Apple Vision Pro for Out-of-Core Ray-Guided Volume Rendering with BorgVR",
+        "source_creators": [
+          "Hrycak, Camilla",
+          "Krüger, Jens"
+        ],
+        "source_venue": "",
+        "source_date": "2025",
+        "source_doi": "",
+        "discovered_pdf": "https://diglib.eg.org/bitstreams/3adcce20-93d7-4a53-bfe1-f23e00c863f0/download",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "vision-pro-volume",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "xr",
+        "volume"
+      ],
+      "year": 2024,
+      "title": "Investigating the Apple Vision Pro Spatial Computing Platform for GPU-Based Volume Visualization",
+      "creators": [
+        "Camilla Hrycak",
+        "David Lewakis",
+        "Jens Krüger"
+      ],
+      "venue": "IEEE VIS 2024 short papers, pp. 181–185",
+      "url": "https://doi.org/10.1109/VIS55277.2024.00044",
+      "pdf_url": "",
+      "doi": "10.1109/VIS55277.2024.00044",
+      "related_url": "",
+      "note": "DVR on visionOS across its AR and VR modes; precursor of borgvr. Useful if the device tiers of D-03 are widened beyond Quest. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/10771092/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "holoview",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "xr",
+        "clipping",
+        "evaluation"
+      ],
+      "year": 2025,
+      "title": "Holoview: An Immersive Mixed-Reality Visualization System for Anatomical Education",
+      "creators": [
+        "Anshul Goswami",
+        "Ojaswa Sharma"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2501.08736",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "HoloLens anatomy teaching system with organ selection and clipping, client-server with hybrid and foveated rendering, and a user study (135% gain in task knowledge, low cognitive load). Same group as shear-warp-gaussian. Read for the education study design next to the use cases in spec file 01.",
+      "arxiv": "2501.08736",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2501.08736"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/holoview.pdf",
+        "bytes": 44838936,
+        "sha256": "4f29dda1cdd18b5e79503840efb9f47704cd8e4f2ca4ff7303ce5599ddf1ced0"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2501.08736",
+        "source_title": "Holoview: An Immersive Mixed-Reality Visualization System for Anatomical Education",
+        "page_title": "[2501.08736] Holoview: An Immersive Mixed-Reality Visualization System for Anatomical Education",
+        "source_creators": [
+          "Goswami, Anshul",
+          "Sharma, Ojaswa"
+        ],
+        "source_venue": "",
+        "source_date": "2025/01/15",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2501.08736",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "xr-medical-coordinated",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "xr",
+        "evaluation"
+      ],
+      "year": 2025,
+      "title": "Coordinated 2D-3D Visualization of Volumetric Medical Data in XR with Multimodal Interactions",
+      "creators": [
+        "Qixuan Liu",
+        "Shi Qiu",
+        "Yinqiao Wang",
+        "Xiwen Wu",
+        "Kenneth Siu Ho Chok",
+        "Chi-Wing Fu",
+        "Pheng-Ann Heng"
+      ],
+      "venue": "IEEE VIS 2025 short papers, pp. 331–335",
+      "url": "https://arxiv.org/abs/2506.22926",
+      "pdf_url": "",
+      "doi": "10.1109/VIS60296.2025.00072",
+      "related_url": "",
+      "note": "From the clipgs and label-aware-gs group, found by following its authors. XR system pairing multi-layer slice views with 3D meshes, driven by gestures and LLM voice commands; 15-participant study plus expert interviews. Read for how this group runs XR user studies (EVA-25).",
+      "arxiv": "2506.22926",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2506.22926"
+      ],
+      "archive": {
+        "path": "pdfs/paper/xr-medical-coordinated.pdf",
+        "bytes": 5318623,
+        "sha256": "fd94ee134f23ffcd9f047e5155116a94456332aec6020e7b783a25be83f20e1a"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2506.22926",
+        "source_title": "Coordinated 2D-3D Visualization of Volumetric Medical Data in XR with Multimodal Interactions",
+        "page_title": "[2506.22926] Coordinated 2D-3D Visualization of Volumetric Medical Data in XR with Multimodal Interactions",
+        "source_creators": [
+          "Liu, Qixuan",
+          "Qiu, Shi",
+          "Wang, Yinqiao",
+          "Wu, Xiwen",
+          "Chok, Kenneth Siu Ho",
+          "Fu, Chi-Wing",
+          "Heng, Pheng-Ann"
+        ],
+        "source_venue": "",
+        "source_date": "2025/06/28",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2506.22926",
+        "checked_on": "2026-12-02"
       }
     },
     {
@@ -5420,7 +7545,7 @@
       "venue": "CVPR",
       "url": "https://arxiv.org/abs/1801.03924",
       "pdf_url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.pdf",
-      "doi": "",
+      "doi": "10.1109/CVPR.2018.00068",
       "related_url": "",
       "note": "Document model version and input normalization. Use clinician assessment and anatomical checks to interpret image-similarity results.",
       "arxiv": "1801.03924",
@@ -5925,6 +8050,630 @@
       }
     },
     {
+      "id": "cinematic-surgical-anatomy-rct",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "evaluation",
+        "imaging"
+      ],
+      "year": 2019,
+      "title": "Comparison of Cinematic Rendering and Computed Tomography for Speed and Comprehension of Surgical Anatomy",
+      "creators": [
+        "Moustafa Elshafei",
+        "Johannes Binder",
+        "Justus Baecker",
+        "Maximilian Brunner",
+        "Michael Uder",
+        "Georg F. Weber",
+        "Robert Grützmann",
+        "Christian Krautz"
+      ],
+      "venue": "JAMA Surgery",
+      "url": "https://doi.org/10.1001/jamasurg.2019.1168",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6705138/pdf/ https://jamanetwork.com/journals/jamasurgery/articlepdf/2734849/jamasurgery_elshafei_2019_oi_190024.pdf",
+      "doi": "10.1001/jamasurg.2019.1168",
+      "related_url": "",
+      "note": "Randomised two-sequence crossover: 18 residents and attending surgeons answered anatomy, planning and strategy questions on 40 cases with CT or cinematic rendering, two-week washout. Cinematic rendering gave more correct and faster answers. The strongest design template found for the clinician assessment (EVA-24) and the main evidence that the path-traced look helps comprehension. Same Erlangen group as cinematic-binder.",
+      "pdf_candidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6705138/pdf/",
+        "https://jamanetwork.com/journals/jamasurgery/articlepdf/2734849/jamasurgery_elshafei_2019_oi_190024.pdf"
+      ],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02",
+        "pdf_attempts": {
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6705138/pdf/": "response is not a PDF",
+          "https://jamanetwork.com/journals/jamasurgery/articlepdf/2734849/jamasurgery_elshafei_2019_oi_190024.pdf": "HTTP 403"
+        }
+      }
+    },
+    {
+      "id": "avis-clinical-study",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "evaluation",
+        "volume"
+      ],
+      "year": 2024,
+      "title": "A Clinical User Study Investigating the Benefits of Adaptive Volumetric Illumination Sampling",
+      "creators": [
+        "Valentin Kraft",
+        "Christian Schumann",
+        "Daniela Salzmann",
+        "Dirk Weyhe",
+        "Gabriel Zachmann",
+        "Andrea Schenk"
+      ],
+      "venue": "IEEE TVCG, pp. 7571–7578",
+      "url": "https://doi.org/10.1109/TVCG.2024.3353926",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2024.3353926",
+      "related_url": "",
+      "note": "Randomised three-period crossover: 10 visceral surgeons, CT of 12 patients, classic DVR against path tracing against AVIS (realistic lighting in real time without noise). Correctness was similar; AVIS was faster with lower workload, and path tracing scored highest on mental demand and frustration (NASA-TLX). Directly relevant to EVA-24 and EVA-28: noise and slowness can cost more than realism gains, which supports showing a converged path-traced look through splats. Open access (CC BY).",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/10403818/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "illumination-comprehension-dvr",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "evaluation",
+        "volume"
+      ],
+      "year": 2011,
+      "title": "About the Influence of Illumination Models on Image Comprehension in Direct Volume Rendering",
+      "creators": [
+        "Florian Lindemann",
+        "Timo Ropinski"
+      ],
+      "venue": "IEEE TVCG (IEEE Visualization 2011), pp. 1922–1931",
+      "url": "https://doi.org/10.1109/TVCG.2011.161",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2011.161",
+      "related_url": "",
+      "note": "User study of seven volumetric illumination models, from gradient shading to shadow and occlusion models, on depth and size judgements with timing and subjective ratings; finds significant differences. The usual citation for global illumination aiding spatial comprehension, and a task design for the depth questions of EVA-26. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/6064955/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "perceptual-medvis-survey",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "evaluation",
+        "volume"
+      ],
+      "year": 2016,
+      "title": "A Survey of Perceptually Motivated 3D Visualization of Medical Image Data",
+      "creators": [
+        "Bernhard Preim",
+        "Alexandra Baer",
+        "Douglas Cunningham",
+        "Tobias Isenberg",
+        "Timo Ropinski"
+      ],
+      "venue": "Computer Graphics Forum (EuroVis STAR), pp. 501–525",
+      "url": "https://doi.org/10.1111/cgf.12927",
+      "pdf_url": "https://hal.inria.fr/hal-01310290/document",
+      "doi": "10.1111/cgf.12927",
+      "related_url": "",
+      "note": "Physics-based lighting and illustrative depth cues for medical data, and how their perceptual effects were evaluated (depth judgement, orientation matching). Use to choose the EVA-26 tasks and to cite evaluation methodology.",
+      "pdf_candidates": [
+        "https://hal.inria.fr/hal-01310290/document"
+      ],
+      "archive": {
+        "path": "pdfs/paper/perceptual-medvis-survey.pdf",
+        "bytes": 13095488,
+        "sha256": "2a450b70ceea1d980964967da5824c48beaf7b6474dd7e062d2e5ef55729128c"
+      },
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "semi-transparent-perception",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "evaluation",
+        "volume"
+      ],
+      "year": 2016,
+      "title": "Evaluating the perception of semi-transparent structures in direct volume rendering techniques",
+      "creators": [
+        "Rickard Englund",
+        "Timo Ropinski"
+      ],
+      "venue": "SIGGRAPH Asia 2016 Symposium on Visualization",
+      "url": "https://doi.org/10.1145/3002151.3002164",
+      "pdf_url": "",
+      "doi": "10.1145/3002151.3002164",
+      "related_url": "",
+      "note": "Crowdsourced study with 300 participants comparing standard DVR and five depth-enhancing techniques on the depth and shape of semi-transparent structures. Evidence on G6 beyond image metrics and a micro-task design usable for remote rating (EVA-24).",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "cinematic-reality-vision-pro",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "evaluation",
+        "xr",
+        "volume"
+      ],
+      "year": 2026,
+      "title": "From screen to space: evaluating Siemens' Cinematic Reality application for medical imaging on the Apple Vision Pro",
+      "creators": [
+        "Gijs Luijten",
+        "Lisle Faray de Paiva",
+        "Sebastian Krueger",
+        "Alexander Brost",
+        "Laura Mazilescu",
+        "Ana Sofia Santos",
+        "Peter Hoyer",
+        "Jens Kleesiek",
+        "Sophia Marie-Therese Schmitz",
+        "Ulf Peter Neumann",
+        "Jan Egger"
+      ],
+      "venue": "Frontiers in Virtual Reality",
+      "url": "https://doi.org/10.3389/frvir.2025.1666614",
+      "pdf_url": "https://public-pages-files-2025.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1666614/pdf",
+      "doi": "10.3389/frvir.2025.1666614",
+      "related_url": "",
+      "note": "Fourteen medical experts used Siemens' Cinematic Reality (cinematic rendering on a headset) with public liver CT and MRCP data and rated it with the System Usability Scale, ISONORM 9242-110-S and open questions: good usability, plus a list of features missing for clinical use beyond education. The commercial product closest to the thesis's headset app, and a ready questionnaire set for EVA-25. Open access (CC BY).",
+      "pdf_candidates": [
+        "https://public-pages-files-2025.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1666614/pdf",
+        "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1666614/pdf"
+      ],
+      "archive": {
+        "path": "pdfs/paper/cinematic-reality-vision-pro.pdf",
+        "bytes": 2428927,
+        "sha256": "53e047d588f3b6e0903beedef0c38d75e965b741685c3be01a1538701f6d6efb"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1666614/full",
+        "source_title": "From screen to space: evaluating Siemens’ Cinematic Reality application for medical imaging on the Apple Vision Pro",
+        "page_title": "Frontiers | From screen to space: evaluating Siemens’ Cinematic Reality application for medical imaging on the Apple Vision Pro",
+        "source_creators": [
+          "Luijten, Gijs",
+          "Faray de Paiva, Lisle",
+          "Krueger, Sebastian",
+          "Brost, Alexander",
+          "Mazilescu, Laura",
+          "Santos, Ana Sofia",
+          "Hoyer, Peter",
+          "Kleesiek, Jens",
+          "Schmitz, Sophia Marie-Therese",
+          "Neumann, Ulf Peter",
+          "Egger, Jan"
+        ],
+        "source_venue": "Frontiers in Virtual Reality",
+        "source_date": "2026/01/05",
+        "source_doi": "10.3389/frvir.2025.1666614",
+        "discovered_pdf": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1666614/pdf",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "ar-cinematic-cardiac",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "evaluation",
+        "xr"
+      ],
+      "year": 2025,
+      "title": "3D cinematic reconstructions of cardiovascular CT presented in augmented reality: subjective assessment of clinical feasibility and potential use cases",
+      "creators": [
+        "Benjamin Böttcher",
+        "Marly van Assen",
+        "Roberto Fari",
+        "Philipp L. von Knebel Doeberitz",
+        "Gabrielle Gershon",
+        "Felix G. Meinel",
+        "Carlo N. De Cecco"
+      ],
+      "venue": "European Radiology Experimental",
+      "url": "https://doi.org/10.1186/s41747-025-00566-1",
+      "pdf_url": "",
+      "doi": "10.1186/s41747-025-00566-1",
+      "related_url": "",
+      "note": "Six radiologists and three cardiologists viewed ten cinematic reconstructions of complex cardiovascular CT first on screen and then in AR, rating image quality and usability on 5-point scales. They saw AR as most useful for patient and student education and multidisciplinary discussion, less for clinical care, the same split as the use cases in spec file 01. A small, reusable design for EVA-25 and EVA-26. Open access (CC BY).",
+      "pdf_candidates": [
+        "https://link.springer.com/content/pdf/10.1186/s41747-025-00566-1.pdf"
+      ],
+      "archive": {
+        "path": "pdfs/paper/ar-cinematic-cardiac.pdf",
+        "bytes": 4129400,
+        "sha256": "a69a0e78d6888a67ff901717fa50d26958a70132389182b5b6f2ac72e8a1b5cc"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://link.springer.com/article/10.1186/s41747-025-00566-1?error=cookies_not_supported&code=46635a18-f682-4248-9ebf-4ee03d7a6b3e",
+        "source_title": "3D cinematic reconstructions of cardiovascular CT presented in augmented reality: subjective assessment of clinical feasibility and potential use cases",
+        "page_title": "3D cinematic reconstructions of cardiovascular CT presented in augmented reality: subjective assessment of clinical feasibility and potential use cases | European Radiology Experimental | Springer Nature Link",
+        "source_creators": [
+          "Böttcher, Benjamin",
+          "van Assen, Marly",
+          "Fari, Roberto",
+          "von Knebel Doeberitz, Philipp L.",
+          "Gershon, Gabrielle",
+          "Meinel, Felix G.",
+          "De Cecco, Carlo N."
+        ],
+        "source_venue": "European Radiology Experimental",
+        "source_date": "2025/12",
+        "source_doi": "10.1186/s41747-025-00566-1",
+        "discovered_pdf": "https://link.springer.com/content/pdf/10.1186/s41747-025-00566-1.pdf",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "cinematic-open-source-eval",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "evaluation",
+        "volume"
+      ],
+      "year": 2023,
+      "title": "Evaluation of cinematic volume rendering open-source and commercial solutions for the exploration of congenital heart data",
+      "creators": [
+        "Irum Baseer",
+        "Israel Valverde",
+        "Abdel H. Moustafa",
+        "Josep Blat",
+        "Oscar Camara"
+      ],
+      "venue": "IEEE VIS 2023 short papers, pp. 76–80",
+      "url": "https://arxiv.org/abs/2308.06510",
+      "pdf_url": "",
+      "doi": "10.1109/VIS54172.2023.00024",
+      "related_url": "",
+      "note": "Clinicians compared an open-source cinematic rendering pipeline (MeVisLab) with a commercial clinical tool on CT of three congenital and two adult hearts, rating structure definition, depth perception, texture, realism and diagnostic ability; the paper also analyses which rendering parameters matter. A question set for EVA-26 and a precedent for judging an open renderer against commercial cinematic rendering.",
+      "arxiv": "2308.06510",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2308.06510"
+      ],
+      "archive": {
+        "path": "pdfs/paper/cinematic-open-source-eval.pdf",
+        "bytes": 36947324,
+        "sha256": "4704dd2300a46fe0376873b0adc4ea18db96e47a216d5060397cb7fc55334f3f"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2308.06510",
+        "source_title": "Evaluation of cinematic volume rendering open-source and commercial solutions for the exploration of congenital heart data",
+        "page_title": "[2308.06510] Evaluation of cinematic volume rendering open-source and commercial solutions for the exploration of congenital heart data",
+        "source_creators": [
+          "Baseer, Irum",
+          "Valverde, Israel",
+          "Moustafa, Abdel H.",
+          "Blat, Josep",
+          "Camara, Oscar"
+        ],
+        "source_venue": "",
+        "source_date": "2023/08/12",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2308.06510",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "cinematic-lecture-education",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "evaluation"
+      ],
+      "year": 2019,
+      "title": "Leveraging medical imaging for medical education — A cinematic rendering-featured lecture",
+      "creators": [
+        "Johannes Binder",
+        "Christian Krautz",
+        "Klaus Engel",
+        "Robert Grützmann",
+        "Franz A. Fellner",
+        "Pascal H. M. Burger",
+        "Michael Scholz"
+      ],
+      "venue": "Annals of Anatomy, pp. 159–165",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30586608/",
+      "pdf_url": "",
+      "doi": "10.1016/j.aanat.2018.12.004",
+      "related_url": "",
+      "note": "Questionnaire of 120 first-year medical and dental students after an anatomy lecture using cinematic rendering: 95.9% found it helpful. Self-assessment only, without a control group. Supports the education use case (spec file 01) and offers a questionnaire template; same Erlangen group as cinematic-binder, with Klaus Engel.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/30586608/",
+        "source_title": "Leveraging medical imaging for medical education - A cinematic rendering-featured lecture",
+        "page_title": "pubmed.ncbi.nlm.nih.gov",
+        "source_creators": [
+          "Binder J",
+          "Krautz C",
+          "Engel K",
+          "Grützmann R",
+          "Fellner FA",
+          "Burger PHM",
+          "Scholz M"
+        ],
+        "source_venue": "Annals of anatomy = Anatomischer Anzeiger : official organ of the Anatomische Gesellschaft",
+        "source_date": "2019 Mar",
+        "source_doi": "10.1016/j.aanat.2018.12.004",
+        "discovered_pdf": "",
+        "pubmed_metadata_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30586608&retmode=json",
+        "pmcid": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "rendering-metrics-review",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "evaluation"
+      ],
+      "year": 2026,
+      "title": "HDR-VDP-2, LPIPS, DISTS, and SSIM for Evaluating Computer-Generated Renderings: A Systematic Review of Use and Perceptual Validation",
+      "creators": [
+        "Matija Grašić",
+        "Andrija Bernik",
+        "Vladimir Cviljušac"
+      ],
+      "venue": "Journal of Imaging, article 500",
+      "url": "https://doi.org/10.3390/jimaging12100500",
+      "pdf_url": "",
+      "doi": "10.3390/jimaging12100500",
+      "related_url": "",
+      "note": "Of 283 studies of rendered imagery, 80.6% report SSIM and 51.9% LPIPS, but only 4.6% test agreement between a metric and human judgement. Cites hybrid-foveated. Use to justify the metric set of EVA-06 and its limits, and to argue for the clinician rating (EVA-24) as the perceptual check. Open access (CC BY).",
+      "pdf_candidates": [
+        "https://www.mdpi.com/2313-433X/12/10/500/pdf"
+      ],
+      "archive": {
+        "path": "pdfs/paper/rendering-metrics-review.pdf",
+        "bytes": 2743548,
+        "sha256": "6dc94fae386b2abcc396a7b4bd52a4afb3060c8dc562f1a9b9df121b3289f970"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://www.mdpi.com/2313-433X/12/10/500",
+        "source_title": "HDR-VDP-2, LPIPS, DISTS, and SSIM for Evaluating Computer-Generated Renderings: A Systematic Review of Use and Perceptual Validation",
+        "page_title": "HDR-VDP-2, LPIPS, DISTS, and SSIM for Evaluating Computer-Generated Renderings: A Systematic Review of Use and Perceptual Validation",
+        "source_creators": [
+          "Grašić, Matija",
+          "Bernik, Andrija",
+          "Cviljušac, Vladimir"
+        ],
+        "source_venue": "Journal of Imaging",
+        "source_date": "2026/10",
+        "source_doi": "10.3390/jimaging12100500",
+        "discovered_pdf": "https://www.mdpi.com/2313-433X/12/10/500/pdf",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "cr-fracture-classification",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "evaluation",
+        "imaging"
+      ],
+      "year": 2024,
+      "title": "Cinematic rendering improves the AO/OTA classification of distal femur fractures compared to volume rendering: a retrospective single-center study",
+      "creators": [
+        "Song Chen",
+        "Xiong Wang",
+        "Zhenxin Zheng",
+        "Zhiqiang Fu"
+      ],
+      "venue": "Frontiers in Bioengineering and Biotechnology",
+      "url": "https://doi.org/10.3389/fbioe.2023.1335759",
+      "pdf_url": "",
+      "doi": "10.3389/fbioe.2023.1335759",
+      "related_url": "",
+      "note": "Two orthopaedic surgeons classified 88 distal femur fractures from cinematic rendering and from classic volume rendering: higher agreement and diagnostic confidence with cinematic rendering, accuracy difference not significant. One of many single-centre reader studies comparing cinematic and classic rendering on PubMed; cite as an example of the comparison, not as evidence of diagnostic benefit (O-04). Open access (CC BY).",
+      "pdf_candidates": [
+        "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1335759/pdf"
+      ],
+      "archive": {
+        "path": "pdfs/paper/cr-fracture-classification.pdf",
+        "bytes": 2628846,
+        "sha256": "c89c533327a3bdc8fcfb6ad17faf25d5e6548939c2f08cbe4ec248bdadbfb4f1"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1335759/full",
+        "source_title": "Cinematic rendering improves the AO/OTA classification of distal femur fractures compared to volume rendering: a retrospective single-center study",
+        "page_title": "Frontiers | Cinematic rendering improves the AO/OTA classification of distal femur fractures compared to volume rendering: a retrospective single-center study",
+        "source_creators": [
+          "Chen, Song",
+          "Wang, Xiong",
+          "Zheng, Zhenxin",
+          "Fu, Zhiqiang"
+        ],
+        "source_venue": "Frontiers in Bioengineering and Biotechnology",
+        "source_date": "2024/01/08",
+        "source_doi": "10.3389/fbioe.2023.1335759",
+        "discovered_pdf": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1335759/pdf",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "gs-nerf-subjective-quality",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "evaluation",
+        "splats"
+      ],
+      "year": 2025,
+      "title": "Evaluating Human Perception of Novel View Synthesis: Subjective Quality Assessment of Gaussian Splatting and NeRF in Dynamic Scenes",
+      "creators": [
+        "Zhang, Yuhang",
+        "Maraval, Joshua",
+        "Zhang, Zhengyu",
+        "Ramin, Nicolas",
+        "Tian, Shishun",
+        "Zhang, Lu"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2501.08072",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Two subjective experiments on GS and NeRF videos with different viewing paths, and a benchmark of objective metrics against the scores that shows where metrics fail. A methods reference for rating headset-path video remotely (EVA-24).",
+      "arxiv": "2501.08072",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2501.08072"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/gs-nerf-subjective-quality.pdf",
+        "bytes": 56627743,
+        "sha256": "21ae3460b5f4c177f7e7a547eb2200094e1aeba6038ef6657eb2a07d0aea3604"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2501.08072",
+        "source_title": "Evaluating Human Perception of Novel View Synthesis: Subjective Quality Assessment of Gaussian Splatting and NeRF in Dynamic Scenes",
+        "page_title": "[2501.08072] Evaluating Human Perception of Novel View Synthesis: Subjective Quality Assessment of Gaussian Splatting and NeRF in Dynamic Scenes",
+        "source_creators": [
+          "Zhang, Yuhang",
+          "Maraval, Joshua",
+          "Zhang, Zhengyu",
+          "Ramin, Nicolas",
+          "Tian, Shishun",
+          "Zhang, Lu"
+        ],
+        "source_venue": "",
+        "source_date": "2025/01/13",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2501.08072",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "xr-depth-perception-survey",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "evaluation",
+        "xr"
+      ],
+      "year": 2021,
+      "title": "The Role of Depth Perception in XR from a Neuroscience Perspective: A Primer and Survey",
+      "creators": [
+        "Vetle Hushagen",
+        "Gustav C. Tresselt",
+        "Noeska N. Smit",
+        "Karsten Specht"
+      ],
+      "venue": "VCBM 2021 (Eurographics Workshop on Visual Computing for Biology and Medicine)",
+      "url": "https://diglib.eg.org/handle/10.2312/vcbm20211344",
+      "pdf_url": "",
+      "doi": "10.2312/vcbm.20211344",
+      "related_url": "",
+      "note": "Primer on depth cues and how the visual system processes them, written for XR in biology and medicine. Background for the claim that stereo viewing aids spatial understanding (EVA-26 depth questions) and for which cues the headset must keep. Found in the Eurographics library via DataCite.",
+      "pdf_candidates": [
+        "https://diglib.eg.org/bitstreams/e2633569-37af-4e9d-8d9b-0a644ce9bf47/download"
+      ],
+      "archive": {
+        "path": "pdfs/paper/xr-depth-perception-survey.pdf",
+        "bytes": 610077,
+        "sha256": "8906aac20ecfbc8fdac2fb80fd3385818c68f62d61df6e9adb1a13974211b1d6"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://diglib.eg.org/items/c63b069f-f7fe-4c69-b32c-78fd6f0947a4",
+        "source_title": "The Role of Depth Perception in XR from a Neuroscience Perspective: A Primer and Survey",
+        "page_title": "The Role of Depth Perception in XR from a Neuroscience Perspective: A Primer and Survey",
+        "source_creators": [
+          "Hushagen, Vetle",
+          "Tresselt, Gustav C.",
+          "Smit, Noeska N.",
+          "Specht, Karsten"
+        ],
+        "source_venue": "",
+        "source_date": "2021",
+        "source_doi": "",
+        "discovered_pdf": "https://diglib.eg.org/bitstreams/e2633569-37af-4e9d-8d9b-0a644ce9bf47/download",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "stereo-dvr-depth",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "evaluation",
+        "xr",
+        "volume"
+      ],
+      "year": 2014,
+      "title": "Investigating Depth Perception with Stereoscopic Volume Rendering",
+      "creators": [
+        "David A. T. Roberts"
+      ],
+      "venue": "CGVC 2014 (Eurographics), pp. 81–82",
+      "url": "https://diglib.eg.org/handle/10.2312/cgvc.20141213.081-082",
+      "pdf_url": "",
+      "doi": "10.2312/cgvc.20141213",
+      "related_url": "",
+      "note": "Two-page study of how volume resolution affects fine depth judgements in stereoscopic DVR of medical data. Minor; cite only alongside stereo-quality on stereo depth in volume rendering.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://diglib.eg.org/handle/10.2312/cgvc.20141213.081-082",
+        "source_title": "",
+        "page_title": "DSpace",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
       "id": "kruger-dvr",
       "format": "paper",
       "priority": 2,
@@ -5966,6 +8715,57 @@
         "source_doi": "",
         "discovered_pdf": "",
         "checked_on": "2026-11-27"
+      }
+    },
+    {
+      "id": "stegmaier-raycasting",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "volume"
+      ],
+      "year": 2005,
+      "title": "A Simple and Flexible Volume Rendering Framework for Graphics-Hardware-based Raycasting",
+      "creators": [
+        "Simon Stegmaier",
+        "Magnus Strengert",
+        "Thomas Klein",
+        "Thomas Ertl"
+      ],
+      "venue": "Volume Graphics 2005 (Eurographics)",
+      "url": "https://diglib.eg.org/items/6dc981cf-c1df-4602-a61d-a8b28dce10a4",
+      "pdf_url": "https://diglib.eg.org/server/api/core/bitstreams/6332f697-49aa-4d89-b4fa-582f74cd9064/content",
+      "doi": "10.2312/VG/VG05/187-195",
+      "related_url": "",
+      "note": "Single-pass GPU raycasting framework that follows the multi-pass approach of Krüger and Westermann. The whole ray loop runs in one fragment shader, which makes new shading effects such as refraction, reflection and transparent isosurfaces easy to add. The authors report higher accuracy than pre-integrated slice-based rendering. Useful as the classical raycasting baseline for the comparison against traditional volume rendering.",
+      "pdf_candidates": [
+        "https://diglib.eg.org/server/api/core/bitstreams/6332f697-49aa-4d89-b4fa-582f74cd9064/content",
+        "https://diglib.eg.org/bitstreams/6332f697-49aa-4d89-b4fa-582f74cd9064/download"
+      ],
+      "archive": {
+        "path": "pdfs/paper/stegmaier-raycasting.pdf",
+        "bytes": 3633752,
+        "sha256": "c43ae671f0168e009434d57d47bc8e408ecb5fb263dd685ff01f1730b9ac26c6",
+        "url": "https://diglib.eg.org/server/api/core/bitstreams/6332f697-49aa-4d89-b4fa-582f74cd9064/content",
+        "resolved_url": "https://diglib.eg.org/server/api/core/bitstreams/6332f697-49aa-4d89-b4fa-582f74cd9064/content",
+        "downloaded_on": "2026-12-02"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://diglib.eg.org/items/6dc981cf-c1df-4602-a61d-a8b28dce10a4",
+        "source_title": "A Simple and Flexible Volume Rendering Framework for Graphics-Hardware-based Raycasting",
+        "page_title": "A Simple and Flexible Volume Rendering Framework for Graphics-Hardware-based Raycasting",
+        "source_creators": [
+          "Stegmaier, Simon",
+          "Strengert, Magnus",
+          "Klein, Thomas",
+          "Ertl, Thomas"
+        ],
+        "source_venue": "",
+        "source_date": "2005",
+        "source_doi": "",
+        "discovered_pdf": "https://diglib.eg.org/bitstreams/6332f697-49aa-4d89-b4fa-582f74cd9064/download",
+        "checked_on": "2026-12-02"
       }
     },
     {
@@ -6350,6 +9150,474 @@
         "source_doi": "10.1371/journal.pone.0312339",
         "discovered_pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0312339&type=printable",
         "checked_on": "2026-11-27"
+      }
+    },
+    {
+      "id": "weiskopf-clipping",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "clipping",
+        "volume"
+      ],
+      "year": 2003,
+      "title": "Interactive Clipping Techniques for Texture-Based Volume Visualization and Volume Shading",
+      "creators": [
+        "Daniel Weiskopf",
+        "Klaus Engel",
+        "Thomas Ertl"
+      ],
+      "venue": "IEEE TVCG, pp. 298–312",
+      "url": "https://doi.org/10.1109/TVCG.2003.1207438",
+      "pdf_url": "",
+      "doi": "10.1109/TVCG.2003.1207438",
+      "related_url": "",
+      "note": "Classic volume clipping with arbitrary clip geometry, plus an optical model that merges surface and volume illumination so that the cut face is shaded consistently. The reference for how a classic renderer handles clip planes (EVA-13) and for what correct shading of a cut surface means (G5). Cited by xclipgs. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/1207438/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "contextual-ambient-occlusion",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "clipping",
+        "relighting",
+        "volume"
+      ],
+      "year": 2024,
+      "title": "Contextual Ambient Occlusion: A volumetric rendering technique that supports real-time clipping",
+      "creators": [
+        "Andrey Titov",
+        "Marta Kersten-Oertel",
+        "Simon Drouin"
+      ],
+      "venue": "Computers & Graphics, article 103884",
+      "url": "https://doi.org/10.1016/j.cag.2024.01.011",
+      "pdf_url": "https://espace2.etsmtl.ca/id/eprint/28405/1/Drouin-S-2024-28405.pdf",
+      "doi": "10.1016/j.cag.2024.01.011",
+      "related_url": "",
+      "note": "Volumetric ambient occlusion that stays exact while the clip shape changes every frame, by recomputing only the voxels whose occlusion the clip affects: the same image as local ambient occlusion, 2–5× faster, no stereo inconsistency, aimed at mixed reality. The closest precedent found for G5 (lighting that follows clipping) and for stage 3 direction 1: precompute, then update only what an edit touches. Open access.",
+      "pdf_candidates": [
+        "https://espace2.etsmtl.ca/id/eprint/28405/1/Drouin-S-2024-28405.pdf"
+      ],
+      "archive": {
+        "path": "pdfs/paper/contextual-ambient-occlusion.pdf",
+        "bytes": 2917845,
+        "sha256": "e4810117045ba51f77727b3b552076d6b6cdf1187b1c3dd68b222365a5b855bb"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://linkinghub.elsevier.com/retrieve/pii/S0097849324000116",
+        "source_title": "",
+        "page_title": "Redirecting",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "rara-clipper",
+      "format": "paper",
+      "priority": 1,
+      "topics": [
+        "clipping",
+        "splats"
+      ],
+      "year": 2025,
+      "title": "RaRa Clipper: A Clipper for Gaussian Splatting Based on Ray Tracer and Rasterizer",
+      "creators": [
+        "Da Li",
+        "Donggang Jia",
+        "Yousef Rajeh",
+        "Dominik Engel",
+        "Ivan Viola"
+      ],
+      "venue": "SIGGRAPH Asia 2025 Conference Papers",
+      "url": "https://doi.org/10.1145/3757377.3763982",
+      "pdf_url": "https://arxiv.org/pdf/2506.20202",
+      "doi": "10.1145/3757377.3763982",
+      "related_url": "",
+      "note": "Clip planes for general Gaussian splats: rasterisation finds the Gaussians the plane cuts, ray tracing computes each one's partial attenuation, so cuts are smooth and unclipped regions are untouched; tested on multi-layer Gaussians with a user study. Cites cinematic-anatomy and multilayer-anatomy and is cited by xclipgs. The non-medical counterpart of clipgs and xclipgs; compare cost and quality when designing the headset clip plane. Open access.",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2506.20202"
+      ],
+      "archive": {
+        "path": "pdfs/paper/rara-clipper.pdf",
+        "bytes": 37043839,
+        "sha256": "d0e0f38d77963c418ccea7303f240a21eb3cea3571ecd09d2ba32aa37da431f8"
+      },
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "remote-rendering-survey",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "live"
+      ],
+      "year": 2015,
+      "title": "A Survey of Interactive Remote Rendering Systems",
+      "creators": [
+        "Shu Shi",
+        "Cheng-Hsin Hsu"
+      ],
+      "venue": "ACM Computing Surveys",
+      "url": "https://doi.org/10.1145/2719921",
+      "pdf_url": "",
+      "doi": "10.1145/2719921",
+      "related_url": "",
+      "note": "Taxonomy of remote rendering: image, model and hybrid streaming, and latency compensation. Use it to frame stage 2 as model streaming (the server sends Gaussians, the headset renders locally) and to name the latency components logged by LIV-10. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "zellmann-remote-volume",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "live",
+        "volume"
+      ],
+      "year": 2021,
+      "title": "Remote Volume Rendering with a Decoupled, Ray-Traced Display Phase",
+      "creators": [
+        "Stefan Zellmann"
+      ],
+      "venue": "STAG 2021 (Eurographics Italian Chapter)",
+      "url": "https://diglib.eg.org/handle/10.2312/stag20211479",
+      "pdf_url": "",
+      "doi": "10.2312/stag.20211479",
+      "related_url": "",
+      "note": "The server ray-casts the volume and sends colour plus reconstructed depth; the client keeps displaying by ray-tracing the depth pixels as spheres and warping them to the current pose until new data arrives. The image-based alternative to stage 2's Gaussian updates; cite when justifying a 3D proxy over streamed frames (LIV-03, LIV-09). Found in the Eurographics library via DataCite.",
+      "pdf_candidates": [
+        "https://diglib.eg.org/bitstreams/387ff6ff-23bd-4b86-918f-d54b237bab31/download"
+      ],
+      "archive": {
+        "path": "pdfs/paper/zellmann-remote-volume.pdf",
+        "bytes": 6923470,
+        "sha256": "ce71d2887fafea0722e79c61926c22bc7e803285902c8bf85a741290459478df"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://diglib.eg.org/items/b19012ca-04fa-4593-9195-a35933c2c9a9",
+        "source_title": "Remote Volume Rendering with a Decoupled, Ray-Traced Display Phase",
+        "page_title": "Remote Volume Rendering with a Decoupled, Ray-Traced Display Phase",
+        "source_creators": [
+          "Zellmann, Stefan"
+        ],
+        "source_venue": "",
+        "source_date": "2021",
+        "source_doi": "",
+        "discovered_pdf": "https://diglib.eg.org/bitstreams/387ff6ff-23bd-4b86-918f-d54b237bab31/download",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "quasar",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "live",
+        "xr"
+      ],
+      "year": 2025,
+      "title": "QUASAR: Quad-based Adaptive Streaming And Rendering",
+      "creators": [
+        "Edward Lu",
+        "Anthony Rowe"
+      ],
+      "venue": "ACM TOG (SIGGRAPH 2025)",
+      "url": "https://doi.org/10.1145/3731213",
+      "pdf_url": "",
+      "doi": "10.1145/3731213",
+      "related_url": "",
+      "note": "Streams compressed quad geometry from a server to an AR or VR client so the client renders new views with full motion parallax; temporal compression cuts bandwidth up to 15×, to about 100 Mbps, and adapts to the network. The surface-geometry counterpart of streamed-proxy; compare its adaptation with LIV-06. Open access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "HTTP 403",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "lapisgs",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "live",
+        "splats",
+        "xr"
+      ],
+      "year": 2025,
+      "title": "LapisGS: Layered Progressive 3D Gaussian Splatting for Adaptive Streaming",
+      "creators": [
+        "Yuang Shi",
+        "Géraldine Morin",
+        "Simone Gasparini",
+        "Wei Tsang Ooi"
+      ],
+      "venue": "3DV 2025, pp. 991–1000",
+      "url": "https://arxiv.org/abs/2408.14823",
+      "pdf_url": "",
+      "doi": "10.1109/3DV66043.2025.00096",
+      "related_url": "",
+      "note": "Cumulative layers of Gaussians with dynamic opacity optimisation, so a coarse model renders first and later layers refine it; 23% of the full size already gives large SSIM and LPIPS gains. A design for LIV-06 (coarse first, then refinements) and for several budget tiers in one package.",
+      "arxiv": "2408.14823",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2408.14823"
+      ],
+      "archive": {
+        "path": "pdfs/paper/lapisgs.pdf",
+        "bytes": 5950314,
+        "sha256": "e9895f20dbad6b11d95974f66319dbfef68ffe3235592e5d158822f3b43c3b1e"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2408.14823",
+        "source_title": "LapisGS: Layered Progressive 3D Gaussian Splatting for Adaptive Streaming",
+        "page_title": "[2408.14823] LapisGS: Layered Progressive 3D Gaussian Splatting for Adaptive Streaming",
+        "source_creators": [
+          "Shi, Yuang",
+          "Morin, Géraldine",
+          "Gasparini, Simone",
+          "Ooi, Wei Tsang"
+        ],
+        "source_venue": "",
+        "source_date": "2024/08/27",
+        "source_doi": "10.1145/3712677.3720466",
+        "discovered_pdf": "https://arxiv.org/pdf/2408.14823",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "l3gs",
+      "format": "preprint",
+      "priority": 2,
+      "topics": [
+        "live",
+        "xr"
+      ],
+      "year": 2025,
+      "title": "L3GS: Layered 3D Gaussian Splats for Efficient 3D Scene Delivery",
+      "creators": [
+        "Yi-Zhen Tsai",
+        "Xuechen Zhang",
+        "Zheng Li",
+        "Jiasi Chen"
+      ],
+      "venue": "arXiv, venue unconfirmed",
+      "url": "https://arxiv.org/abs/2504.05517",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Layered splats plus a scheduler that decides which splats to download when, evaluated with traces of users wearing VR headsets (SSIM 16.9% above baselines). Found through the awesome-gaussians tracker. Read for the scheduling policy behind LIV-06 and for its headset-trace evaluation.",
+      "arxiv": "2504.05517",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2504.05517"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/l3gs.pdf",
+        "bytes": 9396292,
+        "sha256": "789e03e44619933fbfc67bd7e489af73fc2851e381ab2f1f1860fbc8dc698085"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2504.05517",
+        "source_title": "L3GS: Layered 3D Gaussian Splats for Efficient 3D Scene Delivery",
+        "page_title": "[2504.05517] L3GS: Layered 3D Gaussian Splats for Efficient 3D Scene Delivery",
+        "source_creators": [
+          "Tsai, Yi-Zhen",
+          "Zhang, Xuechen",
+          "Li, Zheng",
+          "Chen, Jiasi"
+        ],
+        "source_venue": "",
+        "source_date": "2025/04/07",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2504.05517",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "frags",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "live",
+        "xr",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "FRAGS: Fixed-budget Real-time Adaptive Gaussian Splatting",
+      "creators": [
+        "Arthur Wuhrlin",
+        "Diego Revilla Rubiera",
+        "Anand Bhojan"
+      ],
+      "venue": "IEEE ICME Workshops 2026",
+      "url": "https://doi.org/10.1109/ICMEW69720.2026.11720770",
+      "pdf_url": "",
+      "doi": "10.1109/ICMEW69720.2026.11720770",
+      "related_url": "",
+      "note": "Fixed client GPU memory: the scene is split into a spatial binary tree, the client periodically sends its camera and the server streams only the most relevant nodes. A fixed-budget, view-driven streaming design for memory-limited clients from the same group as splats-under-pressure; compare with streamed-proxy for stage 2. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/11720770/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "completion-aware-progressive",
+      "format": "preprint",
+      "priority": 3,
+      "topics": [
+        "live",
+        "splats"
+      ],
+      "year": 2026,
+      "title": "Completion-Aware Compression for Progressive 3D Gaussian Splatting",
+      "creators": [
+        "Reagan Koo",
+        "Yeong-Gyu Kim",
+        "Eun-Seok Ryu"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.32628",
+      "pdf_url": "",
+      "doi": "",
+      "related_url": "",
+      "note": "Posted 2026-11-24. One compact stream whose prefix at any byte count decodes to a usable partial scene, trading attribute fidelity against making Gaussians available earlier. Relevant if stage 2 updates are sent progressively (LIV-06).",
+      "arxiv": "2611.32628",
+      "pdf_candidates": [
+        "https://arxiv.org/pdf/2611.32628"
+      ],
+      "archive": {
+        "path": "pdfs/preprint/completion-aware-progressive.pdf",
+        "bytes": 34383926,
+        "sha256": "f7bc43c3279f474f7103b0cbe56f6697d1e215efaaba81c301f4acf24571f950"
+      },
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://arxiv.org/abs/2611.32628",
+        "source_title": "Completion-Aware Compression for Progressive 3D Gaussian Splatting",
+        "page_title": "[2611.32628] Completion-Aware Compression for Progressive 3D Gaussian Splatting",
+        "source_creators": [
+          "Koo, Reagan",
+          "Kim, Yeong-Gyu",
+          "Ryu, Eun-Seok"
+        ],
+        "source_venue": "",
+        "source_date": "2026/11/24",
+        "source_doi": "",
+        "discovered_pdf": "https://arxiv.org/pdf/2611.32628",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "dashgaussian",
+      "format": "paper",
+      "priority": 2,
+      "topics": [
+        "live",
+        "splats"
+      ],
+      "year": 2025,
+      "title": "DashGaussian: Optimizing 3D Gaussian Splatting in 200 Seconds",
+      "creators": [
+        "Youyu Chen",
+        "Junjun Jiang",
+        "Kui Jiang",
+        "Xiao Tang",
+        "Zhihao Li",
+        "Xianming Liu",
+        "Yinyu Nie"
+      ],
+      "venue": "CVPR 2025, pp. 11146–11155",
+      "url": "https://doi.org/10.1109/CVPR52734.2025.01041",
+      "pdf_url": "",
+      "doi": "10.1109/CVPR52734.2025.01041",
+      "related_url": "",
+      "note": "Schedules rendering resolution and primitive growth together (fit low frequencies first), speeding up several 3DGS backbones by 45.7% on average without quality loss. A drop-in candidate to shorten refits (FIT-10) and stage 2 updates (LIV-05). Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/11094788/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "remote-medical-gpu-eval",
+      "format": "paper",
+      "priority": 3,
+      "topics": [
+        "live",
+        "evaluation"
+      ],
+      "year": 2020,
+      "title": "Evaluation of Real-Time Remote 3D Rendering of Medical Images using GPUs",
+      "creators": [
+        "Edson A. G. Coutinho",
+        "Bruno M. Carvalho"
+      ],
+      "venue": "IEEE CBMS 2020, pp. 19–24",
+      "url": "https://doi.org/10.1109/CBMS49503.2020.00011",
+      "pdf_url": "",
+      "doi": "10.1109/CBMS49503.2020.00011",
+      "related_url": "",
+      "note": "A method for load-testing a client-server CT volume rendering service against a quality-of-service target. Background for LIV-12 (rented server) and for reporting server capacity. Closed access.",
+      "pdf_candidates": [],
+      "archive": null,
+      "evidence": {
+        "link_status": "reachable",
+        "resolved_url": "https://ieeexplore.ieee.org/document/9183201/",
+        "source_title": "",
+        "page_title": "",
+        "source_creators": [],
+        "source_venue": "",
+        "source_date": "",
+        "source_doi": "",
+        "discovered_pdf": "",
+        "checked_on": "2026-12-02"
       }
     },
     {

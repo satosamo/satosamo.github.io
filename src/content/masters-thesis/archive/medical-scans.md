@@ -17,4 +17,4 @@ In this section we will look at the fundamentals of ct scans. As our primary sou
 
 We will briefly cover its beginnings, advances and the current state-of-art solutions that maximize the quality of the resulting scan but at the same time minimize the exposure to radiation. Then, briefly, we will examine the physics and mathematics behind the process of acquiring and processing ct scans so that a full and informative picture can be made as to where our sources come from.
 
-![Alt text](/images/1_1.svg)
+![Alt text](/assets/thesis-archive/medical-scans-1.svg)

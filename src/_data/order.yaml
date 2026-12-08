@@ -151,11 +151,42 @@ masters-thesis:
   thesis_title: Modern Techniques for Medical Data Imaging on Consumer-Grade Hardware
   blurb: Working notes, drafts, and references for the thesis.
   order:
+    - overview
+    - roadmap
+    - literature
+    - field-map
+    - makebreak
+    - theory
+    - experiments
+    - makebreak
     - seminar
     - project
     - makebreak
-    - field-map
-    - 0_literature
+    - archive
+
+masters-thesis/theory:
+  title: Theory
+  glyph: integral
+  blurb: Derivations and concepts behind the thesis code.
+  order:
+    - concepts
+    - delta-tracking
+
+masters-thesis/archive:
+  title: 2025/26 Proposal
+  glyph: pen
+  blurb: The first year's proposal, notes and seminar slides.
+  order:
+    - introduction
+    - motivation
+    - medical-scans
+    - thoughts
+    - makebreak
+    - intro-presentation
+    - thesis-draft
+    - presentation-1
+    - presentation-2
+    - side-presentation
 
 research:
   title: Research

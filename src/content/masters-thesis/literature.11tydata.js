@@ -11,6 +11,7 @@ const formats = {
   course: "Courses and tutorials",
   talk: "Talks and slides",
   standard: "Standards",
+  patent: "Patents",
   docs: "Technical documentation",
   software: "Software and formats",
   dataset: "Datasets",
