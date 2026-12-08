@@ -10,7 +10,7 @@ glyph: thesis
 - **Faculty:** Faculty of Mathematics, Physics and Informatics, Comenius University Bratislava
 - **Department:** Department of Computer Science
 - **Supervisor:** doc. RNDr. Pavel Chalmovianský, PhD.
-- **Pre-defence:** 10 February 2027
+- **Pre-defence:** 8 February 2027
 - **Submission:** 7 May 2027
 - **Assignment:** [PDF](/assets/thesis-literature/thesis-assignment.pdf)
 
